@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgExp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1322"/>
+      <stop offset="100%" stop-color="#151b2e"/>
+    </linearGradient>
+    <linearGradient id="cardGradExp" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2238"/>
+      <stop offset="100%" stop-color="#121827"/>
+    </linearGradient>
+    <linearGradient id="chartPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="chartGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="glowExp">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#7c3aed" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#bgExp)"/>
+  
+  <!-- Subtle Grid Lines -->
+  <g stroke="rgba(255,255,255,0.03)" stroke-width="1">
+    <line x1="50" y1="50" x2="750" y2="50"/>
+    <line x1="50" y1="150" x2="750" y2="150"/>
+    <line x1="50" y1="250" x2="750" y2="250"/>
+    <line x1="50" y1="350" x2="750" y2="350"/>
+    <line x1="50" y1="450" x2="750" y2="450"/>
+  </g>
+
+  <!-- App Header Bar -->
+  <rect x="50" y="40" width="700" height="48" rx="10" fill="url(#cardGradExp)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="80" cy="64" r="6" fill="#ef4444"/>
+  <circle cx="102" cy="64" r="6" fill="#f59e0b"/>
+  <circle cx="124" cy="64" r="6" fill="#10b981"/>
+  <rect x="250" y="52" width="300" height="24" rx="6" fill="#0b0f19" stroke="rgba(255,255,255,0.05)"/>
+  <text x="400" y="68" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">expense-tracker.san-app.dev/dashboard</text>
+
+  <!-- Metric Cards -->
+  <!-- Card 1: Balance -->
+  <rect x="50" y="110" width="215" height="100" rx="12" fill="url(#cardGradExp)" stroke="rgba(124, 58, 237, 0.3)" filter="url(#glowExp)"/>
+  <text x="74" y="138" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="13">Total Balance</text>
+  <text x="74" y="174" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="28" font-weight="700">$18,420.50</text>
+  <rect x="195" y="125" width="50" height="22" rx="6" fill="rgba(16, 185, 129, 0.15)"/>
+  <text x="220" y="140" fill="#10b981" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">+14.2%</text>
+
+  <!-- Card 2: Income -->
+  <rect x="292" y="110" width="215" height="100" rx="12" fill="url(#cardGradExp)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="316" y="138" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="13">Monthly Income</text>
+  <text x="316" y="174" fill="#10b981" font-family="'Outfit', sans-serif" font-size="28" font-weight="700">$6,250.00</text>
+  <circle cx="475" cy="135" r="14" fill="rgba(16,185,129,0.1)"/>
+  <path d="M 470 137 L 475 132 L 480 137" fill="none" stroke="#10b981" stroke-width="2"/>
+
+  <!-- Card 3: Expenses -->
+  <rect x="535" y="110" width="215" height="100" rx="12" fill="url(#cardGradExp)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="559" y="138" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="13">Total Expenses</text>
+  <text x="559" y="174" fill="#f59e0b" font-family="'Outfit', sans-serif" font-size="28" font-weight="700">$2,410.80</text>
+  <circle cx="718" cy="135" r="14" fill="rgba(245,158,11,0.1)"/>
+  <path d="M 713 133 L 718 138 L 723 133" fill="none" stroke="#f59e0b" stroke-width="2"/>
+
+  <!-- Analytics Chart Area -->
+  <rect x="50" y="230" width="440" height="230" rx="14" fill="url(#cardGradExp)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="74" y="260" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="16" font-weight="600">Financial Growth &amp; Expense Velocity</text>
+  <text x="74" y="280" fill="#64748b" font-family="'Inter', sans-serif" font-size="12">MERN Stack REST API Aggregation Pipeline</text>
+
+  <!-- Area Graph SVG -->
+  <path d="M 80 410 C 130 390, 180 340, 230 360 C 280 380, 330 300, 380 310 C 430 320, 460 270, 470 270 L 470 420 L 80 420 Z" fill="url(#chartPurple)"/>
+  <path d="M 80 410 C 130 390, 180 340, 230 360 C 280 380, 330 300, 380 310 C 430 320, 460 270, 470 270" fill="none" stroke="#a855f7" stroke-width="3"/>
+  
+  <path d="M 80 420 C 140 400, 200 380, 260 395 C 320 410, 380 370, 470 350" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,4"/>
+
+  <!-- Recent Transactions Card -->
+  <rect x="510" y="230" width="240" height="230" rx="14" fill="url(#cardGradExp)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="530" y="260" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="16" font-weight="600">Recent Activity</text>
+
+  <g transform="translate(530, 280)">
+    <rect width="200" height="38" rx="8" fill="#0b0f19" stroke="rgba(255,255,255,0.04)"/>
+    <circle cx="18" cy="19" r="10" fill="rgba(124,58,237,0.2)"/>
+    <text x="36" y="18" fill="#f1f5f9" font-family="'Inter', sans-serif" font-size="11" font-weight="500">Cloud Server Bill</text>
+    <text x="36" y="30" fill="#64748b" font-family="'Inter', sans-serif" font-size="9">MongoDB Atlas</text>
+    <text x="185" y="23" fill="#f59e0b" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="end">-$54.00</text>
+  </g>
+  <g transform="translate(530, 328)">
+    <rect width="200" height="38" rx="8" fill="#0b0f19" stroke="rgba(255,255,255,0.04)"/>
+    <circle cx="18" cy="19" r="10" fill="rgba(16,185,129,0.2)"/>
+    <text x="36" y="18" fill="#f1f5f9" font-family="'Inter', sans-serif" font-size="11" font-weight="500">Freelance Payout</text>
+    <text x="36" y="30" fill="#64748b" font-family="'Inter', sans-serif" font-size="9">Stripe API</text>
+    <text x="185" y="23" fill="#10b981" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="end">+$1,200.00</text>
+  </g>
+  <g transform="translate(530, 376)">
+    <rect width="200" height="38" rx="8" fill="#0b0f19" stroke="rgba(255,255,255,0.04)"/>
+    <circle cx="18" cy="19" r="10" fill="rgba(124,58,237,0.2)"/>
+    <text x="36" y="18" fill="#f1f5f9" font-family="'Inter', sans-serif" font-size="11" font-weight="500">Office Equipment</text>
+    <text x="36" y="30" fill="#64748b" font-family="'Inter', sans-serif" font-size="9">Hardware</text>
+    <text x="185" y="23" fill="#f59e0b" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="end">-$120.00</text>
+  </g>
+</svg>

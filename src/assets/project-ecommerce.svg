@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgShop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101c"/>
+      <stop offset="100%" stop-color="#141829"/>
+    </linearGradient>
+    <linearGradient id="cardShop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#192036"/>
+      <stop offset="100%" stop-color="#111624"/>
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#bgShop)"/>
+
+  <!-- App Header -->
+  <rect x="50" y="40" width="700" height="48" rx="10" fill="url(#cardShop)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="80" cy="64" r="6" fill="#ef4444"/>
+  <circle cx="102" cy="64" r="6" fill="#f59e0b"/>
+  <circle cx="124" cy="64" r="6" fill="#10b981"/>
+  <text x="400" y="68" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">storefront-react.san-app.dev/products</text>
+  
+  <!-- Cart badge top right -->
+  <rect x="670" y="52" width="60" height="24" rx="12" fill="rgba(124,58,237,0.3)" stroke="rgba(124,58,237,0.5)"/>
+  <text x="700" y="68" fill="#c084fc" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">Cart (3)</text>
+
+  <!-- Category Filter Pills Bar -->
+  <g transform="translate(50, 105)">
+    <rect x="0" y="0" width="70" height="28" rx="14" fill="#7c3aed"/>
+    <text x="35" y="18" fill="#ffffff" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">All Tech</text>
+
+    <rect x="80" y="0" width="95" height="28" rx="14" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
+    <text x="127" y="18" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Smart Audio</text>
+
+    <rect x="185" y="0" width="85" height="28" rx="14" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
+    <text x="227" y="18" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Wearables</text>
+
+    <rect x="280" y="0" width="90" height="28" rx="14" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
+    <text x="325" y="18" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Peripherals</text>
+  </g>
+
+  <!-- Product 1 Card -->
+  <g transform="translate(50, 150)">
+    <rect width="215" height="310" rx="14" fill="url(#cardShop)" stroke="rgba(124,58,237,0.3)"/>
+    <!-- Image Box -->
+    <rect x="15" y="15" width="185" height="135" rx="10" fill="#0c101c"/>
+    <circle cx="107" cy="82" r="38" fill="rgba(124,58,237,0.15)"/>
+    <path d="M 85 85 A 25 25 0 0 1 130 85 L 130 95 A 6 6 0 0 1 124 101 L 120 101 A 4 4 0 0 1 116 97 L 116 85 M 85 85 L 85 95 A 6 6 0 0 0 91 101 L 95 101 A 4 4 0 0 0 99 97 L 99 85" 
+          fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+    
+    <text x="15" y="175" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="15" font-weight="700">Wireless Noise-Canceling</text>
+    <text x="15" y="195" fill="#64748b" font-family="'Inter', sans-serif" font-size="11">Hi-Res Audio • 40h Battery</text>
+    
+    <text x="15" y="235" fill="#f59e0b" font-family="'Outfit', sans-serif" font-size="20" font-weight="700">$249.99</text>
+    <text x="100" y="235" fill="#64748b" font-family="'Inter', sans-serif" font-size="13" text-decoration="line-through">$299.99</text>
+
+    <rect x="15" y="255" width="185" height="38" rx="8" fill="#7c3aed"/>
+    <text x="107" y="278" fill="#ffffff" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">Add to Cart</text>
+  </g>
+
+  <!-- Product 2 Card -->
+  <g transform="translate(290, 150)">
+    <rect width="215" height="310" rx="14" fill="url(#cardShop)" stroke="rgba(255,255,255,0.08)"/>
+    <!-- Image Box -->
+    <rect x="15" y="15" width="185" height="135" rx="10" fill="#0c101c"/>
+    <circle cx="107" cy="82" r="38" fill="rgba(245,158,11,0.15)"/>
+    <rect x="90" y="65" width="35" height="42" rx="10" fill="none" stroke="#f59e0b" stroke-width="4"/>
+    <rect x="98" y="55" width="19" height="10" rx="3" fill="#f59e0b"/>
+    
+    <text x="15" y="175" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="15" font-weight="700">Pro Smartwatch Ultra</text>
+    <text x="15" y="195" fill="#64748b" font-family="'Inter', sans-serif" font-size="11">OLED Display • ECG Monitor</text>
+    
+    <text x="15" y="235" fill="#f59e0b" font-family="'Outfit', sans-serif" font-size="20" font-weight="700">$189.00</text>
+
+    <rect x="15" y="255" width="185" height="38" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.1)"/>
+    <text x="107" y="278" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">Add to Cart</text>
+  </g>
+
+  <!-- Product 3 Card / Mini Cart Checkout Preview -->
+  <g transform="translate(530, 150)">
+    <rect width="220" height="310" rx="14" fill="url(#cardShop)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="38" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="16" font-weight="700">Cart Summary</text>
+    
+    <!-- Item 1 -->
+    <g transform="translate(20, 55)">
+      <rect width="180" height="44" rx="8" fill="#0b0e17"/>
+      <text x="12" y="20" fill="#f1f5f9" font-family="'Inter', sans-serif" font-size="11" font-weight="500">Wireless Headset</text>
+      <text x="12" y="34" fill="#64748b" font-family="'Inter', sans-serif" font-size="10">Qty: 1</text>
+      <text x="168" y="26" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="end">$249.99</text>
+    </g>
+
+    <!-- Item 2 -->
+    <g transform="translate(20, 110)">
+      <rect width="180" height="44" rx="8" fill="#0b0e17"/>
+      <text x="12" y="20" fill="#f1f5f9" font-family="'Inter', sans-serif" font-size="11" font-weight="500">USB-C Hub Pro</text>
+      <text x="12" y="34" fill="#64748b" font-family="'Inter', sans-serif" font-size="10">Qty: 2</text>
+      <text x="168" y="26" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="end">$89.00</text>
+    </g>
+
+    <line x1="20" y1="180" x2="200" y2="180" stroke="rgba(255,255,255,0.1)"/>
+    <text x="20" y="205" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Subtotal:</text>
+    <text x="200" y="205" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="14" font-weight="600" text-anchor="end">$338.99</text>
+    <text x="20" y="225" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Shipping:</text>
+    <text x="200" y="225" fill="#10b981" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="end">FREE</text>
+
+    <rect x="20" y="255" width="180" height="38" rx="8" fill="url(#accentGlow)"/>
+    <text x="110" y="278" fill="#ffffff" font-family="'Inter', sans-serif" font-size="12" font-weight="700" text-anchor="middle">Proceed to Checkout →</text>
+  </g>
+</svg>

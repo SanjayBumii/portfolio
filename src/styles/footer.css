@@ -1,0 +1,513 @@
+/* ==========================================================
+   PREMIUM ROYAL CINEMATIC FOOTER
+   Obsidian Black, Deep Royal Purple, Midnight Blue, Champagne Gold
+   ========================================================== */
+
+.royal-footer {
+  position: relative;
+  background: linear-gradient(180deg, #04050a 0%, #020307 50%, #010204 100%);
+  color: var(--text-light);
+  padding-top: 20px;
+  padding-bottom: 40px;
+  overflow: hidden;
+  z-index: 2;
+}
+
+/* ==========================================================
+   3. FOOTER SOPHISTICATED DIVIDER
+   Thin gold gradient line + Glowing diamond center + Particles
+   ========================================================== */
+.footer-royal-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto 50px auto;
+  padding: 0 24px;
+  position: relative;
+}
+
+.footer-divider-line {
+  flex: 1;
+  height: 1px;
+}
+
+.footer-divider-line.left {
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.12) 30%, rgba(212, 175, 55, 0.55) 100%);
+}
+
+.footer-divider-line.right {
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.55) 0%, rgba(212, 175, 55, 0.12) 70%, transparent 100%);
+}
+
+.footer-divider-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 16px;
+  position: relative;
+}
+
+.footer-divider-diamond {
+  font-size: 0.95rem;
+  color: var(--color-gold-champagne);
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.7), 0 0 24px rgba(212, 175, 55, 0.4);
+  animation: diamond-pulse 4s ease-in-out infinite alternate;
+  user-select: none;
+}
+
+.footer-divider-particle {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-gold-metallic);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+  opacity: 0.7;
+}
+
+@keyframes diamond-pulse {
+  0% { transform: scale(0.92); opacity: 0.8; text-shadow: 0 0 8px rgba(212, 175, 55, 0.5); }
+  100% { transform: scale(1.12); opacity: 1; text-shadow: 0 0 16px rgba(212, 175, 55, 0.9), 0 0 28px rgba(212, 175, 55, 0.5); }
+}
+
+/* ==========================================================
+   2. FOOTER COSMIC UNIVERSE BACKGROUND
+   Subtle stars, tiny gold particles, faint nebula, slow trails
+   ========================================================== */
+.footer-cosmic-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.footer-nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  will-change: transform, opacity;
+}
+
+.footer-nebula-purple {
+  width: 480px;
+  height: 480px;
+  bottom: -100px;
+  left: -80px;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.14) 0%, rgba(76, 29, 149, 0.05) 50%, transparent 75%);
+  animation: footer-nebula-drift 26s ease-in-out infinite alternate;
+}
+
+.footer-nebula-blue {
+  width: 520px;
+  height: 520px;
+  top: -80px;
+  right: -100px;
+  background: radial-gradient(circle, rgba(30, 58, 138, 0.14) 0%, rgba(15, 23, 42, 0.04) 50%, transparent 75%);
+  animation: footer-nebula-drift 32s ease-in-out infinite alternate-reverse;
+}
+
+.footer-nebula-gold {
+  width: 400px;
+  height: 400px;
+  top: 30%;
+  left: 35%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.06) 0%, transparent 70%);
+  animation: footer-nebula-drift 28s ease-in-out infinite alternate;
+}
+
+@keyframes footer-nebula-drift {
+  0% { transform: translate3d(0, 0, 0) scale(0.96); opacity: 0.65; }
+  100% { transform: translate3d(30px, -20px, 0) scale(1.08); opacity: 0.85; }
+}
+
+.footer-cosmic-stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 15% 25%, rgba(255, 255, 255, 0.65), transparent),
+    radial-gradient(1.2px 1.2px at 45% 40%, rgba(243, 229, 171, 0.65), transparent),
+    radial-gradient(1px 1px at 75% 20%, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1.5px 1.5px at 85% 65%, rgba(212, 175, 55, 0.75), transparent),
+    radial-gradient(1px 1px at 28% 80%, rgba(243, 229, 171, 0.5), transparent),
+    radial-gradient(1.2px 1.2px at 62% 85%, rgba(255, 255, 255, 0.6), transparent);
+  background-size: 100% 100%;
+  opacity: 0.75;
+}
+
+.footer-cosmic-trail {
+  position: absolute;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.45), transparent);
+  pointer-events: none;
+}
+
+.footer-cosmic-trail.trail-1 {
+  width: 140px;
+  top: 35%;
+  right: 18%;
+  transform: rotate(-12deg);
+  opacity: 0.4;
+  animation: trail-float 14s ease-in-out infinite alternate;
+}
+
+.footer-cosmic-trail.trail-2 {
+  width: 110px;
+  bottom: 25%;
+  left: 22%;
+  transform: rotate(15deg);
+  opacity: 0.35;
+  animation: trail-float 16s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes trail-float {
+  0% { transform: translateY(0) rotate(-12deg); opacity: 0.25; }
+  100% { transform: translateY(-15px) rotate(-10deg); opacity: 0.5; }
+}
+
+/* Content Container relative to background */
+.footer-content-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================================
+   1. MULTI-COLUMN FOOTER GRID
+   ========================================================== */
+.footer-multi-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr 1.15fr 1fr;
+  gap: 40px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col-title {
+  font-family: var(--font-royal);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-gold-champagne);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+  position: relative;
+  display: inline-block;
+}
+
+/* ==========================================================
+   COLUMN 1: PERSONAL BRAND
+   ========================================================== */
+.footer-col-brand {
+  gap: 16px;
+}
+
+.footer-brand-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-brand-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.16) 0%, rgba(139, 92, 246, 0.12) 100%);
+  border: 1px solid var(--border-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-royal);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-gold-champagne);
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.25);
+  flex-shrink: 0;
+}
+
+.footer-brand-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand-name {
+  font-family: var(--font-royal);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-warm-white);
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.footer-brand-role {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-gold-champagne);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.footer-gold-accent-line {
+  width: 52px;
+  height: 2px;
+  background: var(--grad-gold-metallic);
+  border-radius: 1px;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.45);
+}
+
+.footer-brand-tagline {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.62;
+  max-width: 340px;
+}
+
+.footer-brand-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.footer-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--text-dim);
+  transition: color var(--transition-fast);
+}
+
+.footer-meta-icon {
+  color: var(--color-gold-metallic);
+  flex-shrink: 0;
+}
+
+.footer-meta-item.link-item:hover {
+  color: var(--color-gold-champagne);
+}
+
+/* ==========================================================
+   COLUMN 2: QUICK NAVIGATION (Underline animation on hover)
+   ========================================================== */
+.footer-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-nav-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 3px;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.footer-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--grad-gold-metallic);
+  border-radius: 1px;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.45);
+  transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.footer-nav-link:hover {
+  color: var(--color-gold-champagne);
+  transform: translateX(4px);
+}
+
+.footer-nav-link:hover::after {
+  width: 100%;
+}
+
+/* ==========================================================
+   COLUMN 3: TECHNOLOGIES (Compact minimal badges)
+   ========================================================== */
+.footer-tech-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.footer-tech-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border-gold);
+  font-family: var(--font-heading);
+  font-size: 0.80rem;
+  font-weight: 600;
+  color: var(--text-light);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.tech-badge-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--color-gold-champagne);
+  box-shadow: 0 0 6px rgba(212, 175, 55, 0.6);
+  flex-shrink: 0;
+}
+
+.footer-tech-badge:hover {
+  background: rgba(212, 175, 55, 0.1);
+  border-color: var(--color-gold-metallic);
+  color: var(--color-gold-champagne);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+}
+
+/* ==========================================================
+   COLUMN 4: CONNECT WITH ME (Circular Glass Buttons)
+   ========================================================== */
+.footer-connect-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 20px;
+}
+
+.footer-social-circular-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-circular-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(14, 18, 36, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-gold);
+  color: var(--color-gold-champagne);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.footer-circular-btn:hover {
+  background: rgba(212, 175, 55, 0.18);
+  border-color: var(--color-gold-metallic);
+  color: #ffffff;
+  transform: scale(1.08) translateY(-3px);
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
+}
+
+/* ==========================================================
+   4. FOOTER BOTTOM BAR
+   Copyright + Passion statement + Circular Back-to-Top
+   ========================================================== */
+.footer-bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 28px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-copyright {
+  font-size: 0.86rem;
+  color: var(--text-dim);
+}
+
+.footer-passion-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.passion-icon {
+  color: var(--color-gold-champagne);
+  animation: sparkle-pulse 3s ease-in-out infinite;
+}
+
+@keyframes sparkle-pulse {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  50% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0.7; }
+}
+
+.footer-back-to-top-circular {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(12, 16, 32, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-gold);
+  color: var(--color-gold-champagne);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+.footer-back-to-top-circular:hover {
+  background: var(--grad-gold-btn);
+  color: #030407;
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 0 22px rgba(212, 175, 55, 0.55);
+}
+
+/* ==========================================================
+   RESPONSIVE DESIGN FOR FOOTER
+   ========================================================== */
+@media (max-width: 1024px) {
+  .footer-multi-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-multi-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-tech-compact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .footer-back-to-top-circular {
+    align-self: flex-end;
+    margin-top: -30px;
+  }
+}

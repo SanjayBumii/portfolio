@@ -1,0 +1,16 @@
+/* Main CSS Entry Point */
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/navbar.css';
+@import './styles/hero.css';
+@import './styles/about.css';
+@import './styles/techstack.css';
+@import './styles/skills.css';
+@import './styles/projects.css';
+@import './styles/timeline.css';
+@import './styles/services.css';
+@import './styles/whyme.css';
+@import './styles/contact.css';
+@import './styles/modal.css';
+@import './styles/footer.css';
+@import './styles/responsive.css';

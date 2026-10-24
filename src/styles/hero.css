@@ -1,0 +1,458 @@
+.hero-section {
+  min-height: 100vh;
+  padding-top: calc(var(--nav-height) + 50px);
+  padding-bottom: 90px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px;
+  align-items: center;
+}
+
+/* Left Hero Content */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  background: var(--grad-pill);
+  border: 1px solid var(--border-gold);
+  margin-bottom: 24px;
+  font-family: var(--font-royal);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gold-champagne);
+  letter-spacing: 0.1em;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6), 0 0 16px rgba(212, 175, 55, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hero-badge .status-ping {
+  position: relative;
+  display: flex;
+  width: 8px;
+  height: 8px;
+}
+
+.hero-badge .status-ping-outer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--color-gold-metallic);
+  opacity: 0.75;
+  animation: ping 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.hero-badge .status-ping-inner {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-gold-metallic);
+  box-shadow: 0 0 8px var(--color-gold-bright);
+}
+
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2.3);
+    opacity: 0;
+  }
+}
+
+.hero-title-greeting {
+  font-size: clamp(2.9rem, 5.5vw, 4.5rem);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  margin-bottom: 12px;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--text-warm-white);
+}
+
+.hero-title-greeting .name-highlight {
+  font-family: var(--font-royal);
+  background: var(--grad-hero-name);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  letter-spacing: 0.02em;
+  filter: drop-shadow(0 2px 16px rgba(212, 175, 55, 0.3));
+}
+
+.hero-title-role {
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 22px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.hero-title-role .accent-text {
+  background: var(--grad-gold-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+  font-size: 1.12rem;
+  line-height: 1.78;
+  color: var(--text-muted);
+  max-width: 580px;
+  margin-bottom: 38px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 44px;
+}
+
+.hero-quick-stats {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-subtle);
+  width: 100%;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-family: var(--font-royal);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--text-white);
+  letter-spacing: 0.02em;
+}
+
+.stat-value.gold {
+  color: var(--color-gold-champagne);
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
+}
+
+.stat-value.purple {
+  color: var(--color-purple-light);
+  text-shadow: 0 0 12px rgba(139, 92, 246, 0.3);
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  margin-top: 3px;
+}
+
+/* ==========================================================
+   6. HERO SECTION: GALAXY CORE & SCIENTIFIC ORBITAL RINGS
+   ========================================================== */
+.hero-visual-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1000px;
+}
+
+/* Breathing Galaxy Core Glow */
+.galaxy-core-glow {
+  position: absolute;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.16) 0%, rgba(139, 92, 246, 0.22) 35%, rgba(30, 58, 138, 0.18) 60%, transparent 75%);
+  filter: blur(50px);
+  z-index: 1;
+  pointer-events: none;
+  animation: galaxy-core-pulse 10s ease-in-out infinite alternate;
+}
+
+@keyframes galaxy-core-pulse {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+/* Scientific Orbital Rings */
+.orbital-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orbital-ring-1 {
+  width: 520px;
+  height: 520px;
+  border: 1px solid rgba(212, 175, 55, 0.12);
+  animation: rotate-orbit-clockwise 65s linear infinite;
+}
+
+.orbital-ring-2 {
+  width: 590px;
+  height: 590px;
+  border: 1px dashed rgba(139, 92, 246, 0.14);
+  animation: rotate-orbit-counter 85s linear infinite;
+}
+
+.orbital-node {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--color-gold-metallic);
+  box-shadow: 0 0 10px var(--color-gold-bright);
+}
+
+.node-1 {
+  width: 6px;
+  height: 6px;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.node-2 {
+  width: 5px;
+  height: 5px;
+  bottom: -2.5px;
+  right: 25%;
+}
+
+@keyframes rotate-orbit-clockwise {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotate-orbit-counter {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+/* Hero Visual Glass Card with 3D Tilt */
+.hero-visual-card {
+  width: 100%;
+  max-width: 450px;
+  background: linear-gradient(180deg, rgba(14, 18, 36, 0.75) 0%, rgba(6, 8, 18, 0.90) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(212, 175, 55, 0.12);
+  position: relative;
+  z-index: 2;
+  transition: transform 0.15s ease-out, border-color var(--transition-normal), box-shadow var(--transition-normal);
+  transform-style: preserve-3d;
+}
+
+.hero-visual-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.4), transparent);
+  pointer-events: none;
+}
+
+.hero-visual-card:hover {
+  border-color: var(--border-gold-hover);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.9), 0 0 35px rgba(212, 175, 55, 0.25);
+}
+
+/* Floating Tech Pills */
+.floating-tech-pill {
+  position: absolute;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  background: rgba(8, 11, 24, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-gold);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.65), 0 0 15px rgba(212, 175, 55, 0.12);
+  z-index: 4;
+}
+
+.pill-react {
+  top: -16px;
+  right: -12px;
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.4);
+  animation: float-pill-1 5s ease-in-out infinite alternate;
+}
+
+.pill-node {
+  bottom: -16px;
+  left: -12px;
+  color: #22c55e;
+  border-color: rgba(34, 197, 94, 0.4);
+  animation: float-pill-2 5.5s ease-in-out infinite alternate;
+}
+
+.pill-mongo {
+  top: 48%;
+  right: -24px;
+  color: #10b981;
+  border-color: rgba(16, 185, 129, 0.4);
+  animation: float-pill-3 4.8s ease-in-out infinite alternate;
+}
+
+@keyframes float-pill-1 {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes float-pill-2 {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(8px) rotate(-2deg); }
+}
+
+@keyframes float-pill-3 {
+  0% { transform: translateY(0) translateX(0); }
+  100% { transform: translateY(-6px) translateX(-4px); }
+}
+
+/* Central Card Banner */
+.mern-hero-banner {
+  text-align: center;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 22px;
+}
+
+.mern-badge-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-royal);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-gold-champagne);
+  letter-spacing: 0.12em;
+  margin-bottom: 6px;
+}
+
+.mern-hero-title {
+  font-family: var(--font-royal);
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  background: var(--grad-gold-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.mern-hero-sub {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+
+/* 4 Tech Pillars Grid Inside Card */
+.mern-stack-quad {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.mern-pillar {
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all var(--transition-fast);
+}
+
+.mern-pillar:hover {
+  background: rgba(212, 175, 55, 0.06);
+  border-color: var(--border-gold);
+  transform: translateY(-2px);
+}
+
+.pillar-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.04);
+  flex-shrink: 0;
+}
+
+.pillar-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.pillar-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+.pillar-role {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+}
+
+/* Live Status Bar */
+.developer-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(212, 175, 55, 0.06);
+  border: 1px solid var(--border-gold);
+  font-size: 0.78rem;
+  color: var(--color-gold-champagne);
+  font-weight: 500;
+}
+
+.status-indicator-live {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-gold-metallic);
+  box-shadow: 0 0 8px var(--color-gold-bright);
+  flex-shrink: 0;
+}

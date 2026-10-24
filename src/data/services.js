@@ -1,0 +1,42 @@
+export const servicesData = [
+  {
+    id: 'fullstack',
+    title: 'Full Stack Web Development',
+    description: 'Modern full-stack applications built using the MERN stack (MongoDB, Express.js, React.js, and Node.js). Designed for reliability, clean code separation, and smooth user journeys.',
+    iconName: 'Layers',
+    deliverables: ['Custom MERN architecture', 'Decoupled API client setup', 'State & cache management', 'Production build deployment'],
+    tag: 'Core Specialization',
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    description: 'Responsive and interactive React.js interfaces engineered with modern component lifecycles, hooks, smooth micro-animations, and intuitive user experiences.',
+    iconName: 'Layout',
+    deliverables: ['Modular React components', 'Interactive dashboards & forms', 'CSS Grid & Flexbox layouts', 'High performance rendering'],
+    tag: 'Client-Side Excellence',
+  },
+  {
+    id: 'backend',
+    title: 'Backend Development',
+    description: 'REST APIs and backend services using Node.js and Express.js with secure authentication mechanisms, input validation, and optimized throughput.',
+    iconName: 'Server',
+    deliverables: ['Clean RESTful routes', 'JWT authentication & bcrypt', 'Middleware error handling', 'Postman API documentation'],
+    tag: 'Server Logic',
+  },
+  {
+    id: 'database',
+    title: 'Database Integration',
+    description: 'MongoDB database design, Mongoose schema modeling, document indexing, and aggregation pipelines for efficient data querying and persistence.',
+    iconName: 'Database',
+    deliverables: ['Document schema modeling', 'Mongoose validation rules', 'Complex aggregation queries', 'MongoDB Atlas cloud setup'],
+    tag: 'Data Persistence',
+  },
+  {
+    id: 'responsive',
+    title: 'Responsive UI Design',
+    description: 'Mobile-friendly interfaces adapted for mobile phones, tablets, laptops, and ultra-wide screens with zero layout shifts and accessible UI elements.',
+    iconName: 'Smartphone',
+    deliverables: ['Fluid cross-device styling', 'Mobile hamburger menus', 'Accessible tap targets', 'Cross-browser compatibility'],
+    tag: 'Adaptive Layouts',
+  },
+];

@@ -1,0 +1,97 @@
+:root {
+  /* ==========================================================
+     DEEP SPACE COSMIC & ROYAL PALETTE
+     Deep Space: #030308, #070714, #0B0B18
+     Cosmic: Deep Navy, Royal Purple, Violet, Midnight Blue
+     Luxury: Metallic Gold, Champagne Gold, Warm White
+     ========================================================== */
+  --bg-primary: #030308;
+  --bg-space-deep: #030308;
+  --bg-space-mid: #070714;
+  --bg-space-nebula: #0b0b18;
+  --bg-secondary: #070714;
+  
+  /* Translucent Glass Surfaces (allows cosmic universe to shine through) */
+  --bg-card: rgba(8, 10, 22, 0.70);
+  --bg-card-hover: rgba(13, 17, 34, 0.85);
+  --bg-glass: rgba(7, 9, 20, 0.65);
+  --bg-glass-modal: rgba(4, 5, 12, 0.95);
+
+  /* Authentic Metallic & Champagne Gold System (Not Neon Yellow) */
+  --color-gold-metallic: #d4af37;
+  --color-gold-champagne: #f3e5ab;
+  --color-gold-antique: #b38728;
+  --color-gold-bright: #f0c342;
+  --color-gold-dim: #8c7026;
+  --color-gold-glow: rgba(212, 175, 55, 0.28);
+  --color-gold-glow-strong: rgba(212, 175, 55, 0.45);
+  --color-gold-glow-subtle: rgba(212, 175, 55, 0.12);
+
+  /* Deep Cosmic Palette */
+  --color-cosmic-purple: #120826;
+  --color-cosmic-navy: #080e24;
+  --color-purple-royal: #160a2c;
+  --color-purple-primary: #8b5cf6;
+  --color-purple-vibrant: #7c3aed;
+  --color-purple-light: #c084fc;
+  --color-purple-glow: rgba(139, 92, 246, 0.25);
+  --color-nebula-blue: rgba(30, 58, 138, 0.22);
+  --color-nebula-purple: rgba(124, 58, 237, 0.18);
+  --color-nebula-gold: rgba(212, 175, 55, 0.12);
+
+  /* Clean Typography Colors & Soft Warm White */
+  --text-white: #ffffff;
+  --text-warm-white: #fdfbf7;
+  --text-light: #f1f4f9;
+  --text-champagne: #f5eedb;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+
+  /* Borders & Micro-Highlights */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-gold: rgba(212, 175, 55, 0.24);
+  --border-gold-hover: rgba(212, 175, 55, 0.65);
+  --border-gold-bright: rgba(243, 229, 171, 0.45);
+  --border-purple: rgba(139, 92, 246, 0.32);
+
+  /* Luxury Cosmic Gradients */
+  --grad-space-void: radial-gradient(circle at 50% 25%, #0b0b18 0%, #070714 45%, #030308 90%);
+  --grad-gold-metallic: linear-gradient(135deg, #f3e5ab 0%, #d4af37 45%, #aa7c11 100%);
+  --grad-gold-btn: linear-gradient(135deg, #f5e6b8 0%, #d4af37 50%, #b38728 100%);
+  --grad-gold-btn-hover: linear-gradient(135deg, #ffffff 0%, #f3e5ab 45%, #d4af37 100%);
+  --grad-hero-name: linear-gradient(135deg, #ffffff 15%, #f5eedb 45%, #d4af37 80%, #aa7c11 100%);
+  --grad-purple-gold: linear-gradient(135deg, #c084fc 0%, #8b5cf6 45%, #d4af37 100%);
+  --grad-card-surface: linear-gradient(180deg, rgba(14, 18, 36, 0.70) 0%, rgba(6, 8, 18, 0.85) 100%);
+  --grad-card-royal: linear-gradient(180deg, rgba(18, 13, 34, 0.72) 0%, rgba(7, 9, 20, 0.88) 100%);
+  --grad-pill: linear-gradient(135deg, rgba(212, 175, 55, 0.14) 0%, rgba(139, 92, 246, 0.12) 100%);
+  --grad-gold-divider: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.15) 20%, rgba(212, 175, 55, 0.6) 50%, rgba(212, 175, 55, 0.15) 80%, transparent 100%);
+  --grad-accent-btn: linear-gradient(135deg, #170f2b 0%, #0c081a 100%);
+
+  /* Typography */
+  --font-royal: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Grotesk', monospace;
+
+  /* Elevation Shadows & Cosmic Glows */
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 12px 35px rgba(0, 0, 0, 0.70);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.88);
+  --shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.22);
+  --glow-purple: 0 0 35px rgba(139, 92, 246, 0.22);
+  --glow-gold: 0 0 35px rgba(212, 175, 55, 0.26);
+  --glow-gold-subtle: 0 0 20px rgba(212, 175, 55, 0.15);
+
+  /* Sizing & Radii */
+  --max-width: 1220px;
+  --nav-height: 78px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}

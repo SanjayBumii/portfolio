@@ -1,0 +1,598 @@
+@import './variables.css';
+
+/* ==========================================================
+   RESET & FOUNDATION
+   ========================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 24px);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-light);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.68;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Custom Luxury Cosmic Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-space-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: #111528;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-space-deep);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-metallic);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-white);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--text-muted);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  transition: all var(--transition-fast);
+}
+
+/* ==========================================================
+   1. DEEP SPACE CINEMATIC BACKGROUND SYSTEM
+   ========================================================== */
+.ambient-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  background-color: var(--bg-space-deep);
+}
+
+/* Layer 1: Deep Space Gradient Void */
+.space-void-base {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 90% 70% at 50% 25%, #0b0b18 0%, #070714 50%, #030308 100%);
+  pointer-events: none;
+}
+
+/* Layer 2: Soft Morphing Nebula Clouds (High-Visibility & Cinematic) */
+.nebula-cloud {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.nebula-purple-violet {
+  width: 780px;
+  height: 780px;
+  top: 2%;
+  left: -140px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.28) 0%, rgba(109, 40, 217, 0.16) 45%, rgba(67, 18, 126, 0.06) 70%, transparent 85%);
+  animation: morph-nebula-purple 38s ease-in-out infinite alternate;
+}
+
+.nebula-midnight-blue {
+  width: 860px;
+  height: 860px;
+  bottom: -80px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.26) 0%, rgba(30, 58, 138, 0.18) 45%, rgba(15, 23, 42, 0.08) 70%, transparent 85%);
+  animation: morph-nebula-blue 44s ease-in-out infinite alternate;
+}
+
+.nebula-cosmic-gold {
+  width: 660px;
+  height: 660px;
+  top: 42%;
+  left: 28%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.16) 0%, rgba(180, 130, 30, 0.09) 45%, rgba(120, 80, 10, 0.03) 70%, transparent 85%);
+  animation: morph-nebula-gold 40s ease-in-out infinite alternate;
+}
+
+.nebula-royal-indigo {
+  width: 720px;
+  height: 720px;
+  top: 25%;
+  right: -60px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(79, 70, 229, 0.12) 50%, rgba(30, 27, 75, 0.05) 75%, transparent 85%);
+  animation: morph-nebula-indigo 46s ease-in-out infinite alternate;
+}
+
+@keyframes morph-nebula-purple {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.85; }
+  50% { transform: translate3d(80px, 100px, 0) scale(1.15); opacity: 1; }
+  100% { transform: translate3d(40px, 180px, 0) scale(0.92); opacity: 0.80; }
+}
+
+@keyframes morph-nebula-blue {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.85; }
+  50% { transform: translate3d(-100px, -80px, 0) scale(1.12); opacity: 0.95; }
+  100% { transform: translate3d(-50px, 120px, 0) scale(0.95); opacity: 0.80; }
+}
+
+@keyframes morph-nebula-gold {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.80; }
+  50% { transform: translate3d(-60px, -70px, 0) scale(1.10); opacity: 0.95; }
+  100% { transform: translate3d(70px, -30px, 0) scale(0.95); opacity: 0.75; }
+}
+
+@keyframes morph-nebula-indigo {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.80; }
+  50% { transform: translate3d(60px, -90px, 0) scale(1.14); opacity: 0.95; }
+  100% { transform: translate3d(-40px, 50px, 0) scale(0.94); opacity: 0.75; }
+}
+
+/* Subtle Geometric Mesh */
+.royal-geometric-mesh {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(212, 175, 55, 0.018) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.018) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 1) 20%, rgba(0, 0, 0, 0) 80%);
+  -webkit-mask-image: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 1) 20%, rgba(0, 0, 0, 0) 80%);
+  pointer-events: none;
+}
+
+/* Radial Spotlight behind the Hero Section */
+.hero-radial-spotlight {
+  position: absolute;
+  top: -160px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 950px;
+  height: 700px;
+  background: radial-gradient(ellipse at 50% 40%, rgba(212, 175, 55, 0.09) 0%, rgba(139, 92, 246, 0.07) 45%, transparent 75%);
+  pointer-events: none;
+  animation: subtle-spotlight-pulse 12s ease-in-out infinite alternate;
+}
+
+@keyframes subtle-spotlight-pulse {
+  0% { opacity: 0.75; transform: translateX(-50%) scale(0.96); }
+  100% { opacity: 1; transform: translateX(-50%) scale(1.04); }
+}
+
+/* Canvas for Celestial Starfield & Shooting Stars */
+.luxury-particle-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Scroll Progress Bar at Top */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, var(--color-purple-primary), var(--color-gold-metallic), var(--color-gold-champagne));
+  z-index: 9999;
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.45);
+  transition: width 0.1s ease-out;
+}
+
+/* ==========================================================
+   CUSTOM LUXURY COSMIC CURSOR
+   ========================================================== */
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  background: var(--color-gold-champagne);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  margin-top: -3.5px;
+  margin-left: -3.5px;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.8), 0 0 20px rgba(243, 229, 171, 0.4);
+  transition: transform 0.05s linear, width 0.25s ease, height 0.25s ease, background-color 0.2s ease;
+}
+
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid rgba(212, 175, 55, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  margin-top: -17px;
+  margin-left: -17px;
+  transition: width 0.25s cubic-bezier(0.16, 1, 0.3, 1), height 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, transform 0.08s ease-out;
+}
+
+.custom-cursor-dot.hovered {
+  width: 10px;
+  height: 10px;
+  margin-top: -5px;
+  margin-left: -5px;
+  background: #ffffff;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.9);
+}
+
+.custom-cursor-ring.hovered {
+  width: 50px;
+  height: 50px;
+  margin-top: -25px;
+  margin-left: -25px;
+  border-color: rgba(212, 175, 55, 0.85);
+  background: rgba(212, 175, 55, 0.06);
+}
+
+/* ==========================================================
+   LAYOUT & CONTAINER UTILITIES
+   ========================================================== */
+.app-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  animation: cosmicReveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes cosmicReveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  position: relative;
+  z-index: 1;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 58px;
+}
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 18px;
+  border-radius: var(--radius-full);
+  background: var(--grad-pill);
+  border: 1px solid var(--border-gold);
+  font-family: var(--font-royal);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gold-champagne);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.section-badge .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-gold-metallic);
+  box-shadow: 0 0 8px var(--color-gold-bright);
+  animation: pulse-dot 2s infinite ease-in-out;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.6; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.25); }
+}
+
+.section-title {
+  font-size: clamp(2.3rem, 4.2vw, 3.2rem);
+  font-family: var(--font-heading);
+  margin-bottom: 18px;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+
+.section-title .gradient-text {
+  background: var(--grad-gold-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline;
+}
+
+.section-subtitle {
+  font-size: 1.08rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* ==========================================================
+   10. COSMIC GLASS CARDS
+   ========================================================== */
+.glass-card {
+  background: var(--grad-card-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.35), transparent);
+  pointer-events: none;
+}
+
+.glass-card:hover {
+  border-color: var(--border-gold-hover);
+  box-shadow: var(--shadow-lg), var(--glow-gold-subtle);
+}
+
+/* ==========================================================
+   REDESIGNED BUTTONS
+   ========================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 26px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+/* Primary Button: Royal Dark Obsidian with Metallic Gold Micro-Border */
+.btn-primary {
+  background: linear-gradient(135deg, #170f2b 0%, #0c081a 100%);
+  color: var(--text-white);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.12) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-gold-metallic);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25), 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.btn-primary:hover::after {
+  opacity: 1;
+}
+
+/* Secondary Button: Subtle Translucent Glass */
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-light);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--border-gold);
+  color: var(--text-white);
+  transform: translateY(-2px);
+}
+
+/* Gold Button: Premium Metallic Gold with Obsidian Black Text */
+.btn-gold {
+  background: var(--grad-gold-btn);
+  color: #040508;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+}
+
+.btn-gold:hover {
+  background: var(--grad-gold-btn-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.55);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-gold-champagne);
+  border: 1px solid var(--border-gold);
+}
+
+.btn-outline:hover {
+  background: rgba(212, 175, 55, 0.12);
+  border-color: var(--color-gold-metallic);
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px var(--glow-gold-subtle);
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 13px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-light);
+  letter-spacing: 0.03em;
+}
+
+.badge-gold {
+  background: rgba(212, 175, 55, 0.12);
+  border-color: rgba(212, 175, 55, 0.35);
+  color: var(--color-gold-champagne);
+}
+
+.badge-purple {
+  background: rgba(139, 92, 246, 0.14);
+  border-color: rgba(192, 132, 252, 0.35);
+  color: var(--color-purple-light);
+}
+
+/* ==========================================================
+   SECTION DIVIDERS
+   ========================================================== */
+.section-divider-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.divider-line-left, .divider-line-right {
+  flex: 1;
+  height: 1px;
+}
+
+.divider-line-left {
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.35) 100%);
+}
+
+.divider-line-right {
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.35) 0%, transparent 100%);
+}
+
+.divider-emblem {
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emblem-diamond {
+  color: var(--color-gold-metallic);
+  font-size: 0.95rem;
+  filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.5));
+}
+
+/* ==========================================================
+   SCROLL ANIMATIONS & REVEALS
+   ========================================================== */
+.animate-fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .custom-cursor-dot, .custom-cursor-ring {
+    display: none !important;
+  }
+  .luxury-particle-canvas, .hero-radial-spotlight, .nebula-cloud, .orbital-ring {
+    animation: none !important;
+  }
+}

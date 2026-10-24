@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgFN" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d"/>
+      <stop offset="100%" stop-color="#141829"/>
+    </linearGradient>
+    <linearGradient id="cardFN" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#182036"/>
+      <stop offset="100%" stop-color="#101524"/>
+    </linearGradient>
+    <linearGradient id="meterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="glowGreen">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#10b981" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#bgFN)"/>
+
+  <!-- App Header -->
+  <rect x="50" y="40" width="700" height="48" rx="10" fill="url(#cardFN)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="80" cy="64" r="6" fill="#ef4444"/>
+  <circle cx="102" cy="64" r="6" fill="#f59e0b"/>
+  <circle cx="124" cy="64" r="6" fill="#10b981"/>
+  <text x="400" y="68" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">ai-fakenews-verifier.san-app.dev</text>
+
+  <!-- Left: Text Analysis Input Window -->
+  <rect x="50" y="110" width="410" height="350" rx="14" fill="url(#cardFN)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="70" y="130" width="370" height="38" rx="8" fill="#0b0e17" stroke="rgba(124,58,237,0.3)"/>
+  <text x="85" y="154" fill="#a855f7" font-family="'JetBrains Mono', monospace" font-size="12">URL or Headline Input to Analyze...</text>
+
+  <!-- Mock Raw Text Extracted -->
+  <rect x="70" y="180" width="370" height="150" rx="8" fill="#0b0e17" stroke="rgba(255,255,255,0.05)"/>
+  <text x="85" y="206" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="12" font-weight="600">Sample Article Ingestion:</text>
+  <text x="85" y="230" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">"Global tech conference announces record participation and breakthrough</text>
+  <text x="85" y="248" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">quantum computing advancements verified by independent scientific peer</text>
+  <text x="85" y="266" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">review boards across international institutions."</text>
+
+  <!-- TF-IDF Token Badges -->
+  <g transform="translate(85, 290)">
+    <rect x="0" y="0" width="65" height="22" rx="4" fill="rgba(124,58,237,0.2)"/>
+    <text x="32" y="15" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">TF-IDF: 0.84</text>
+
+    <rect x="75" y="0" width="70" height="22" rx="4" fill="rgba(245,158,11,0.2)"/>
+    <text x="110" y="15" fill="#fbbf24" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">NLP Vector</text>
+
+    <rect x="155" y="0" width="85" height="22" rx="4" fill="rgba(16,185,129,0.2)"/>
+    <text x="197" y="15" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">Source Trust: 98%</text>
+  </g>
+
+  <!-- Algorithm Evaluation Bar -->
+  <rect x="70" y="350" width="370" height="90" rx="10" fill="#0c1220" stroke="rgba(255,255,255,0.06)"/>
+  <text x="85" y="375" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Ensemble Classifier Voting:</text>
+  
+  <text x="85" y="400" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="10">Logistic Reg: 94%</text>
+  <rect x="175" y="392" width="70" height="8" rx="4" fill="#334155"/>
+  <rect x="175" y="392" width="66" height="8" rx="4" fill="#10b981"/>
+
+  <text x="85" y="420" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="10">Random Forest: 96%</text>
+  <rect x="175" y="412" width="70" height="8" rx="4" fill="#334155"/>
+  <rect x="175" y="412" width="67" height="8" rx="4" fill="#10b981"/>
+
+  <text x="260" y="400" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="10">SVM: 95%</text>
+  <rect x="335" y="392" width="70" height="8" rx="4" fill="#334155"/>
+  <rect x="335" y="392" width="66" height="8" rx="4" fill="#10b981"/>
+
+  <text x="260" y="420" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="10">Naive Bayes: 92%</text>
+  <rect x="335" y="412" width="70" height="8" rx="4" fill="#334155"/>
+  <rect x="335" y="412" width="64" height="8" rx="4" fill="#10b981"/>
+
+  <!-- Right: Verification Gauge Card -->
+  <rect x="480" y="110" width="270" height="350" rx="14" fill="url(#cardFN)" stroke="rgba(255,255,255,0.08)"/>
+  
+  <!-- Speedometer / Confidence Gauge Arc -->
+  <path d="M 520 250 A 90 90 0 0 1 710 250" fill="none" stroke="#1e293b" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 520 250 A 90 90 0 0 1 695 190" fill="none" stroke="url(#meterGrad)" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- Center Status -->
+  <circle cx="615" cy="245" r="48" fill="#0f172a" stroke="rgba(16,185,129,0.5)" stroke-width="3" filter="url(#glowGreen)"/>
+  <text x="615" y="240" fill="#10b981" font-family="'Outfit', sans-serif" font-size="20" font-weight="700" text-anchor="middle">94.8%</text>
+  <text x="615" y="258" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" text-anchor="middle">CONFIDENCE</text>
+
+  <!-- Result Pill -->
+  <rect x="525" y="315" width="180" height="38" rx="19" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.4)"/>
+  <circle cx="545" cy="334" r="5" fill="#10b981"/>
+  <text x="620" y="339" fill="#10b981" font-family="'Outfit', sans-serif" font-size="14" font-weight="700" text-anchor="middle">VERIFIED REAL</text>
+
+  <!-- Metrics Breakdown -->
+  <rect x="505" y="375" width="220" height="60" rx="8" fill="#0b0f19" stroke="rgba(255,255,255,0.04)"/>
+  <text x="520" y="398" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">NLP Semantic Vector:</text>
+  <text x="705" y="398" fill="#a855f7" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" text-anchor="end">Clean</text>
+  <text x="520" y="420" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Sensationalism Score:</text>
+  <text x="705" y="420" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" text-anchor="end">Low (0.04)</text>
+</svg>

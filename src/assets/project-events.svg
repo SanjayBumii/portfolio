@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgEv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e111d"/>
+      <stop offset="100%" stop-color="#17182e"/>
+    </linearGradient>
+    <linearGradient id="cardEv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d2238"/>
+      <stop offset="100%" stop-color="#121626"/>
+    </linearGradient>
+    <linearGradient id="purpleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#bgEv)"/>
+
+  <!-- App Header -->
+  <rect x="50" y="40" width="700" height="48" rx="10" fill="url(#cardEv)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="80" cy="64" r="6" fill="#ef4444"/>
+  <circle cx="102" cy="64" r="6" fill="#f59e0b"/>
+  <circle cx="124" cy="64" r="6" fill="#10b981"/>
+  <text x="400" y="68" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">eventify-portal.san-app.dev/admin/events</text>
+
+  <!-- Left Sidebar (Admin / User Modules Navigation) -->
+  <rect x="50" y="105" width="180" height="355" rx="12" fill="url(#cardEv)" stroke="rgba(255,255,255,0.08)"/>
+  
+  <text x="75" y="138" fill="#64748b" font-family="'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1">USER PORTAL</text>
+  <rect x="65" y="150" width="150" height="32" rx="6" fill="rgba(124,58,237,0.15)" stroke="rgba(124,58,237,0.3)"/>
+  <text x="80" y="171" fill="#c084fc" font-family="'Inter', sans-serif" font-size="12" font-weight="500">Explore Events</text>
+
+  <rect x="65" y="190" width="150" height="32" rx="6" fill="transparent"/>
+  <text x="80" y="211" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">My Bookings</text>
+
+  <text x="75" y="255" fill="#64748b" font-family="'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1">ADMIN CONTROLS</text>
+  <rect x="65" y="265" width="150" height="32" rx="6" fill="#0f172a" stroke="rgba(245,158,11,0.3)"/>
+  <circle cx="78" cy="281" r="4" fill="#f59e0b"/>
+  <text x="90" y="286" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="12" font-weight="600">Event Manager</text>
+
+  <rect x="65" y="305" width="150" height="32" rx="6" fill="transparent"/>
+  <text x="80" y="326" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Attendee Records</text>
+
+  <rect x="65" y="345" width="150" height="32" rx="6" fill="transparent"/>
+  <text x="80" y="366" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12">Role Permissions</text>
+
+  <!-- Right: Events Grid & Analytics -->
+  <!-- Top Banner: Event Stats -->
+  <g transform="translate(245, 105)">
+    <rect width="505" height="70" rx="12" fill="url(#cardEv)" stroke="rgba(255,255,255,0.08)"/>
+    
+    <text x="25" y="32" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Total Live Events</text>
+    <text x="25" y="56" fill="#f8fafc" font-family="'Outfit', sans-serif" font-size="22" font-weight="700">48 Events</text>
+
+    <line x1="165" y1="18" x2="165" y2="54" stroke="rgba(255,255,255,0.1)"/>
+
+    <text x="185" y="32" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Registered Attendees</text>
+    <text x="185" y="56" fill="#a855f7" font-family="'Outfit', sans-serif" font-size="22" font-weight="700">3,420</text>
+
+    <line x1="335" y1="18" x2="335" y2="54" stroke="rgba(255,255,255,0.1)"/>
+
+    <text x="355" y="32" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Approval Queue</text>
+    <text x="355" y="56" fill="#f59e0b" font-family="'Outfit', sans-serif" font-size="22" font-weight="700">5 Pending</text>
+  </g>
+
+  <!-- Event Showcase Card 1 -->
+  <g transform="translate(245, 190)">
+    <rect width="245" height="270" rx="12" fill="url(#cardEv)" stroke="rgba(124,58,237,0.3)"/>
+    <rect width="245" height="110" rx="12" fill="url(#purpleGradient)"/>
+    <rect x="15" y="15" width="70" height="22" rx="6" fill="rgba(0,0,0,0.4)"/>
+    <text x="50" y="30" fill="#ffffff" font-family="'Inter', sans-serif" font-size="10" font-weight="600" text-anchor="middle">OCT 24, 2026</text>
+    <text x="15" y="90" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="16" font-weight="700">DevCon Summit</text>
+    
+    <text x="15" y="140" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Full Stack &amp; Cloud Architecture</text>
+    <text x="15" y="160" fill="#64748b" font-family="'Inter', sans-serif" font-size="11">Hall A • 850 Attendees</text>
+
+    <rect x="15" y="180" width="215" height="6" rx="3" fill="#0f172a"/>
+    <rect x="15" y="180" width="180" height="6" rx="3" fill="#a855f7"/>
+    <text x="15" y="202" fill="#a855f7" font-family="'Inter', sans-serif" font-size="10">85% Capacity Booked</text>
+
+    <rect x="15" y="220" width="215" height="34" rx="8" fill="#7c3aed"/>
+    <text x="122" y="242" fill="#ffffff" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">Manage Event</text>
+  </g>
+
+  <!-- Event Showcase Card 2 -->
+  <g transform="translate(505, 190)">
+    <rect width="245" height="270" rx="12" fill="url(#cardEv)" stroke="rgba(255,255,255,0.08)"/>
+    <rect width="245" height="110" rx="12" fill="#1e293b"/>
+    <rect x="15" y="15" width="70" height="22" rx="6" fill="rgba(245,158,11,0.2)"/>
+    <text x="50" y="30" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="10" font-weight="600" text-anchor="middle">NOV 12, 2026</text>
+    <text x="15" y="90" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="16" font-weight="700">Tech Expo 2026</text>
+    
+    <text x="15" y="140" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Modern Web &amp; AI Exhibition</text>
+    <text x="15" y="160" fill="#64748b" font-family="'Inter', sans-serif" font-size="11">Virtual • 1,200 Attendees</text>
+
+    <rect x="15" y="180" width="215" height="6" rx="3" fill="#0f172a"/>
+    <rect x="15" y="180" width="130" height="6" rx="3" fill="#f59e0b"/>
+    <text x="15" y="202" fill="#f59e0b" font-family="'Inter', sans-serif" font-size="10">60% Capacity Booked</text>
+
+    <rect x="15" y="220" width="215" height="34" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.1)"/>
+    <text x="122" y="242" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="12" font-weight="600" text-anchor="middle">View Details</text>
+  </g>
+</svg>
