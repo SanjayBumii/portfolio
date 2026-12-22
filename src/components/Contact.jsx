@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { motion } from 'framer-motion';
 import { contactInfo, socialLinks } from '../data/socialLinks';
 import {
   Mail,
@@ -8,7 +9,6 @@ import {
   CheckCircle2,
   AlertCircle,
   Info,
-  Sparkles,
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 
@@ -112,7 +112,13 @@ const Contact = () => {
 
         <div className="contact-grid">
           {/* Left Column: Exact Contact Details from Resume */}
-          <div className="glass-card contact-info-panel interactive-target">
+          <motion.div
+            className="glass-card contact-info-panel"
+            initial={{ opacity: 0, x: -24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+          >
             <div className="contact-availability-badge">
               <span className="availability-dot" />
               <span>{contactInfo.availability}</span>
@@ -120,7 +126,14 @@ const Contact = () => {
 
             <div className="contact-channels">
               {/* Email */}
-              <div className="contact-item">
+              <motion.div
+                className="contact-item"
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+                whileHover={{ x: 4 }}
+              >
                 <div className="contact-icon-box">
                   <Mail size={20} />
                 </div>
@@ -130,10 +143,17 @@ const Contact = () => {
                     <a href={`mailto:${contactInfo.email}`}>{contactInfo.email}</a>
                   </div>
                 </div>
-              </div>
+              </motion.div>
 
               {/* Phone */}
-              <div className="contact-item">
+              <motion.div
+                className="contact-item"
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: 0.16, ease: [0.16, 1, 0.3, 1] }}
+                whileHover={{ x: 4 }}
+              >
                 <div className="contact-icon-box">
                   <Phone size={20} />
                 </div>
@@ -143,10 +163,17 @@ const Contact = () => {
                     <a href={`tel:${contactInfo.phone}`}>+91 {contactInfo.phone}</a>
                   </div>
                 </div>
-              </div>
+              </motion.div>
 
               {/* Location */}
-              <div className="contact-item">
+              <motion.div
+                className="contact-item"
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: 0.24, ease: [0.16, 1, 0.3, 1] }}
+                whileHover={{ x: 4 }}
+              >
                 <div className="contact-icon-box">
                   <MapPin size={20} />
                 </div>
@@ -156,40 +183,52 @@ const Contact = () => {
                     {contactInfo.location}
                   </div>
                 </div>
-              </div>
+              </motion.div>
             </div>
 
             {/* Social Links: GitHub & LinkedIn only */}
             <div className="contact-social-section">
               <h4 className="social-heading">Professional Networks</h4>
               <div className="social-links-list">
-                {socialLinks.map((social) => {
+                {socialLinks.map((social, sIdx) => {
                   const IconComponent = socialIconMap[social.iconName] || GithubIcon;
                   return (
-                    <a
+                    <motion.a
                       key={social.name}
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="social-link-pill"
-                      aria-label={`Visit Sanjay . S on ${social.name}`}
+                      aria-label={`Visit Sanjay S on ${social.name}`}
+                      initial={{ opacity: 0, y: 12 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.2 }}
+                      transition={{ duration: 0.42, delay: 0.28 + sIdx * 0.08 }}
+                      whileHover={{ y: -3, x: 4, scale: 1.01 }}
+                      whileTap={{ scale: 0.98 }}
                     >
                       <div className="social-pill-left">
-                        <IconComponent size={18} color="#8b5cf6" />
+                        <IconComponent size={18} color="#B6FF00" />
                         <span>{social.name}</span>
                       </div>
                       <span className="social-placeholder-tag">{social.displayUrl}</span>
-                    </a>
+                    </motion.a>
                   );
                 })}
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* Right Column: Clean Floating-Label Form with Validation */}
-          <div className="glass-card contact-form-card interactive-target">
+          <motion.div
+            className="glass-card contact-form-card"
+            initial={{ opacity: 0, x: 24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+          >
             <div className="form-header-note">
-              <Info size={15} style={{ display: 'inline', marginRight: '6px', verticalAlign: 'middle', color: '#8b5cf6' }} />
+              <Info size={15} style={{ display: 'inline', marginRight: '6px', verticalAlign: 'middle', color: '#B6FF00' }} />
               <span>Frontend validated submission form. Send a direct inquiry.</span>
             </div>
 
@@ -288,11 +327,14 @@ const Contact = () => {
                 {errors.message && <span className="form-error-msg">{errors.message}</span>}
               </div>
 
-              <button
+              <motion.button
                 type="submit"
                 className="btn btn-primary form-btn-submit"
                 disabled={isSubmitting}
                 id="btn-send-message"
+                whileHover={{ y: -2, scale: 1.01 }}
+                whileTap={{ scale: 0.97 }}
+                transition={{ type: 'spring', stiffness: 400, damping: 24 }}
               >
                 {isSubmitting ? (
                   <span>Processing...</span>
@@ -302,9 +344,9 @@ const Contact = () => {
                     <Send size={16} />
                   </>
                 )}
-              </button>
+              </motion.button>
             </form>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

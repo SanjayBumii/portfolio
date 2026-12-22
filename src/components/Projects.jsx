@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { projects } from '../data/projects';
 import ProjectCard from './ProjectCard';
 import ProjectModal from './ProjectModal';
+import Reveal from './Reveal';
 import { Sparkles } from 'lucide-react';
 
 const categories = ['All', 'MERN Stack', 'Frontend'];
@@ -18,8 +20,11 @@ const Projects = () => {
   });
 
   return (
-    <section id="projects" className="section projects-section" aria-label="Featured Projects Showcase">
-      {/* 11. PROJECT BACKGROUND: Subtle Cosmic Environment behind Cards */}
+    <section
+      id="projects"
+      className="section projects-section"
+      aria-label="Featured Projects Showcase"
+    >
       <div className="projects-cosmic-environment" aria-hidden="true">
         <div className="projects-galaxy-glow" />
         <div className="projects-nebula-cloud" />
@@ -27,30 +32,36 @@ const Projects = () => {
       </div>
 
       <div className="container projects-container">
-        {/* 6. PROJECTS HERO HEADER */}
-        <div className="section-header projects-header">
-          <div className="section-badge">
-            <Sparkles size={14} className="badge-sparkle-icon" />
-            <span>Digital Showcase</span>
-          </div>
+        <div className="projects-header-row">
+          <Reveal className="section-header projects-header">
+            <div className="section-badge">
+              <Sparkles size={14} className="badge-sparkle-icon" />
+              <span>Project Showcase</span>
+            </div>
 
-          <h2 className="projects-hero-title">
-            Featured <span className="gradient-text-gold">Projects</span>
-          </h2>
+            <h2 className="projects-hero-title">
+              Featured <span className="gradient-text-gold">Projects</span>
+            </h2>
 
-          <p className="projects-hero-subtitle">
-            Selected projects showcasing my development skills, creativity, and problem-solving.
-          </p>
+            <p className="projects-hero-subtitle">
+              Selected full-stack and frontend projects showcasing my MERN stack development skills, clean UI design, and practical problem-solving.
+            </p>
+          </Reveal>
 
-          {/* 10. PROJECT CATEGORY FILTER */}
-          <div className="projects-filter-bar" role="tablist" aria-label="Project categories">
+          <div
+            className="projects-filter-bar"
+            role="tablist"
+            aria-label="Project categories"
+          >
             {categories.map((cat) => (
               <button
                 key={cat}
                 type="button"
                 role="tab"
                 aria-selected={activeCategory === cat}
-                className={`project-filter-btn ${activeCategory === cat ? 'active' : ''}`}
+                className={`project-filter-btn ${
+                  activeCategory === cat ? 'active' : ''
+                }`}
                 onClick={() => setActiveCategory(cat)}
               >
                 <span>{cat}</span>
@@ -59,25 +70,28 @@ const Projects = () => {
           </div>
         </div>
 
-        {/* 9. BALANCED RESPONSIVE GRID */}
-        <div className="projects-showcase-grid">
-          {filteredProjects.map((project, index) => (
-            <ProjectCard
-              key={project.id}
-              project={project}
-              index={index}
-              onSelectProject={(proj) => setSelectedProject(proj)}
-            />
-          ))}
-        </div>
+        <motion.div className="projects-showcase-grid" layout>
+          <AnimatePresence mode="popLayout">
+            {filteredProjects.map((project, index) => (
+              <ProjectCard
+                key={project.id}
+                project={project}
+                index={index}
+                totalCount={projects.length}
+                onSelectProject={(proj) => setSelectedProject(proj)}
+              />
+            ))}
+          </AnimatePresence>
+        </motion.div>
 
-        {/* Detail Modal for Full Technical Specs */}
-        {selectedProject && (
-          <ProjectModal
-            project={selectedProject}
-            onClose={() => setSelectedProject(null)}
-          />
-        )}
+        <AnimatePresence>
+          {selectedProject && (
+            <ProjectModal
+              project={selectedProject}
+              onClose={() => setSelectedProject(null)}
+            />
+          )}
+        </AnimatePresence>
       </div>
     </section>
   );

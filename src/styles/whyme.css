@@ -26,14 +26,14 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.35), transparent);
+  background: linear-gradient(90deg, transparent, rgba(182, 255, 0, 0.35), transparent);
   pointer-events: none;
 }
 
 .whyme-card:hover {
   transform: translateY(-5px);
   border-color: var(--border-gold-hover);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8), 0 0 25px rgba(212, 175, 55, 0.18);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8), 0 0 25px rgba(182, 255, 0, 0.18);
 }
 
 .whyme-card-top {
@@ -47,7 +47,7 @@
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: rgba(212, 175, 55, 0.08);
+  background: rgba(182, 255, 0, 0.08);
   border: 1px solid var(--border-gold);
   display: flex;
   align-items: center;
@@ -59,7 +59,7 @@
 .whyme-card:hover .whyme-icon-box {
   transform: scale(1.08);
   border-color: var(--color-gold-metallic);
-  box-shadow: 0 0 14px rgba(212, 175, 55, 0.25);
+  box-shadow: 0 0 14px rgba(182, 255, 0, 0.25);
 }
 
 .whyme-metric {
@@ -67,7 +67,7 @@
   font-size: 0.74rem;
   font-weight: 700;
   color: var(--color-gold-champagne);
-  background: rgba(212, 175, 55, 0.1);
+  background: rgba(182, 255, 0, 0.1);
   border: 1px solid var(--border-gold);
   padding: 4px 10px;
   border-radius: var(--radius-full);

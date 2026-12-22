@@ -22,7 +22,7 @@
   bottom: -36px;
   left: 19px;
   width: 2px;
-  background: linear-gradient(180deg, rgba(139, 92, 246, 0.4) 0%, rgba(212, 175, 55, 0.5) 100%);
+  background: linear-gradient(180deg, rgba(9, 62, 120, 0.4) 0%, rgba(182, 255, 0, 0.5) 100%);
   opacity: 0.5;
 }
 
@@ -39,7 +39,7 @@
   border-radius: 50%;
   background: var(--bg-primary);
   border: 3px solid var(--color-gold-metallic);
-  box-shadow: 0 0 16px rgba(212, 175, 55, 0.4);
+  box-shadow: 0 0 16px rgba(182, 255, 0, 0.4);
   z-index: 2;
 }
 
@@ -62,7 +62,7 @@
 .timeline-card:hover {
   transform: translateY(-3px);
   border-color: var(--border-gold-hover);
-  box-shadow: var(--shadow-lg), 0 0 25px rgba(212, 175, 55, 0.18);
+  box-shadow: var(--shadow-lg), 0 0 25px rgba(182, 255, 0, 0.18);
 }
 
 .timeline-header {
@@ -142,7 +142,7 @@
 .education-card:hover {
   transform: translateY(-3px);
   border-color: var(--border-gold-hover);
-  box-shadow: var(--shadow-lg), 0 0 25px rgba(212, 175, 55, 0.18);
+  box-shadow: var(--shadow-lg), 0 0 25px rgba(182, 255, 0, 0.18);
 }
 
 .education-meta {
@@ -182,7 +182,7 @@
 }
 
 .course-badge:hover {
-  background: rgba(212, 175, 55, 0.08);
+  background: rgba(182, 255, 0, 0.08);
   border-color: var(--color-gold-metallic);
   color: #ffffff;
 }
@@ -193,7 +193,7 @@
 .cert-card-luxury {
   padding: 40px;
   border: 1px solid var(--border-gold-hover);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 35px rgba(212, 175, 55, 0.22);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 35px rgba(182, 255, 0, 0.22);
   background: linear-gradient(180deg, rgba(20, 14, 38, 0.82) 0%, rgba(8, 11, 22, 0.94) 100%);
   border-radius: var(--radius-lg);
   position: relative;
@@ -215,7 +215,7 @@
 .cert-card-luxury:hover {
   transform: translateY(-4px);
   border-color: var(--color-gold-bright);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.9), 0 0 45px rgba(212, 175, 55, 0.35);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.9), 0 0 45px rgba(182, 255, 0, 0.35);
 }
 
 .cert-luxury-top {
@@ -229,12 +229,12 @@
   width: 60px;
   height: 60px;
   border-radius: 16px;
-  background: rgba(212, 175, 55, 0.12);
+  background: rgba(182, 255, 0, 0.12);
   border: 1px solid var(--border-gold-bright);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+  box-shadow: 0 0 25px rgba(182, 255, 0, 0.35);
   color: var(--color-gold-champagne);
 }
 
@@ -362,7 +362,7 @@
 .language-card:hover {
   transform: translateY(-5px);
   border-color: var(--border-gold-hover);
-  box-shadow: var(--shadow-lg), 0 0 25px rgba(212, 175, 55, 0.18);
+  box-shadow: var(--shadow-lg), 0 0 25px rgba(182, 255, 0, 0.18);
 }
 
 .language-card-top {
@@ -376,7 +376,7 @@
   width: 46px;
   height: 46px;
   border-radius: 12px;
-  background: rgba(212, 175, 55, 0.08);
+  background: rgba(182, 255, 0, 0.08);
   border: 1px solid var(--border-gold);
   display: flex;
   align-items: center;
@@ -411,7 +411,7 @@
   align-items: center;
   gap: 8px;
   font-size: 0.84rem;
-  color: #34d399;
+  color: #B6FF00;
   padding-top: 14px;
   border-top: 1px solid var(--border-subtle);
   margin-top: auto;

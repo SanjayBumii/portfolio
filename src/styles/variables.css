@@ -1,93 +1,118 @@
 :root {
   /* ==========================================================
-     DEEP SPACE COSMIC & ROYAL PALETTE
-     Deep Space: #030308, #070714, #0B0B18
-     Cosmic: Deep Navy, Royal Purple, Violet, Midnight Blue
-     Luxury: Metallic Gold, Champagne Gold, Warm White
+     STRICT EDITORIAL DEVELOPER PALETTE
+     Primary Background: #0B0B0C
+     Deep Blue: #093E78
+     Accent: Lime Green (#B6FF00)
      ========================================================== */
-  --bg-primary: #030308;
-  --bg-space-deep: #030308;
-  --bg-space-mid: #070714;
-  --bg-space-nebula: #0b0b18;
-  --bg-secondary: #070714;
-  
-  /* Translucent Glass Surfaces (allows cosmic universe to shine through) */
-  --bg-card: rgba(8, 10, 22, 0.70);
-  --bg-card-hover: rgba(13, 17, 34, 0.85);
-  --bg-glass: rgba(7, 9, 20, 0.65);
-  --bg-glass-modal: rgba(4, 5, 12, 0.95);
+  --bg-primary: #0B0B0C;
+  --bg-space-deep: #0B0B0C;
+  --bg-space-mid: #0E1522;
+  --bg-space-nebula: #093E78;
+  --bg-secondary: #101318;
+  --bg-deep-blue: #093E78;
+  --bg-deep-blue-dark: #062950;
+  --bg-deep-blue-soft: rgba(9, 62, 120, 0.24);
 
-  /* Authentic Metallic & Champagne Gold System (Not Neon Yellow) */
-  --color-gold-metallic: #d4af37;
-  --color-gold-champagne: #f3e5ab;
-  --color-gold-antique: #b38728;
-  --color-gold-bright: #f0c342;
-  --color-gold-dim: #8c7026;
-  --color-gold-glow: rgba(212, 175, 55, 0.28);
-  --color-gold-glow-strong: rgba(212, 175, 55, 0.45);
-  --color-gold-glow-subtle: rgba(212, 175, 55, 0.12);
+  /* Translucent Glass Surfaces */
+  --bg-card: rgba(14, 18, 26, 0.78);
+  --bg-card-hover: rgba(9, 62, 120, 0.26);
+  --bg-glass: rgba(11, 11, 12, 0.78);
+  --bg-glass-modal: rgba(11, 11, 12, 0.96);
 
-  /* Deep Cosmic Palette */
-  --color-cosmic-purple: #120826;
-  --color-cosmic-navy: #080e24;
-  --color-purple-royal: #160a2c;
-  --color-purple-primary: #8b5cf6;
-  --color-purple-vibrant: #7c3aed;
-  --color-purple-light: #c084fc;
-  --color-purple-glow: rgba(139, 92, 246, 0.25);
-  --color-nebula-blue: rgba(30, 58, 138, 0.22);
-  --color-nebula-purple: rgba(124, 58, 237, 0.18);
-  --color-nebula-gold: rgba(212, 175, 55, 0.12);
+  /* Strategic Lime Green Accent */
+  --color-lime: #B6FF00;
+  --color-lime-bright: #C8FF3D;
+  --color-lime-deep: #8AC800;
+  --color-lime-soft: rgba(182, 255, 0, 0.12);
+  --color-lime-glow: rgba(182, 255, 0, 0.24);
+  --color-blue: #093E78;
+  --color-blue-light: #3B82CE;
+  --color-blue-soft: rgba(9, 62, 120, 0.28);
+  --color-blue-glow: rgba(9, 62, 120, 0.42);
 
-  /* Clean Typography Colors & Soft Warm White */
-  --text-white: #ffffff;
-  --text-warm-white: #fdfbf7;
-  --text-light: #f1f4f9;
-  --text-champagne: #f5eedb;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
+  /* Legacy Variable Aliases Mapped Strictly to #0B0B0C / #093E78 / #B6FF00 */
+  --color-cyan-bright: #B6FF00;
+  --color-cyan-primary: #8AC800;
+  --color-cyan-soft: #C8FF3D;
+  --color-cyan-sky: #4F95E8;
+  --color-cyan-glow: rgba(182, 255, 0, 0.22);
+  --color-cyan-glow-subtle: rgba(182, 255, 0, 0.10);
 
-  /* Borders & Micro-Highlights */
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-gold: rgba(212, 175, 55, 0.24);
-  --border-gold-hover: rgba(212, 175, 55, 0.65);
-  --border-gold-bright: rgba(243, 229, 171, 0.45);
-  --border-purple: rgba(139, 92, 246, 0.32);
+  --color-gold-metallic: #B6FF00;
+  --color-gold-champagne: #D9FF7A;
+  --color-gold-light: #C8FF3D;
+  --color-gold-antique: #8AC800;
+  --color-gold-bright: #B6FF00;
+  --color-gold-dim: #4F7300;
+  --color-gold-glow: rgba(182, 255, 0, 0.20);
+  --color-gold-glow-strong: rgba(182, 255, 0, 0.34);
+  --color-gold-glow-subtle: rgba(182, 255, 0, 0.10);
 
-  /* Luxury Cosmic Gradients */
-  --grad-space-void: radial-gradient(circle at 50% 25%, #0b0b18 0%, #070714 45%, #030308 90%);
-  --grad-gold-metallic: linear-gradient(135deg, #f3e5ab 0%, #d4af37 45%, #aa7c11 100%);
-  --grad-gold-btn: linear-gradient(135deg, #f5e6b8 0%, #d4af37 50%, #b38728 100%);
-  --grad-gold-btn-hover: linear-gradient(135deg, #ffffff 0%, #f3e5ab 45%, #d4af37 100%);
-  --grad-hero-name: linear-gradient(135deg, #ffffff 15%, #f5eedb 45%, #d4af37 80%, #aa7c11 100%);
-  --grad-purple-gold: linear-gradient(135deg, #c084fc 0%, #8b5cf6 45%, #d4af37 100%);
-  --grad-card-surface: linear-gradient(180deg, rgba(14, 18, 36, 0.70) 0%, rgba(6, 8, 18, 0.85) 100%);
-  --grad-card-royal: linear-gradient(180deg, rgba(18, 13, 34, 0.72) 0%, rgba(7, 9, 20, 0.88) 100%);
-  --grad-pill: linear-gradient(135deg, rgba(212, 175, 55, 0.14) 0%, rgba(139, 92, 246, 0.12) 100%);
-  --grad-gold-divider: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.15) 20%, rgba(212, 175, 55, 0.6) 50%, rgba(212, 175, 55, 0.15) 80%, transparent 100%);
-  --grad-accent-btn: linear-gradient(135deg, #170f2b 0%, #0c081a 100%);
+  --color-cosmic-purple: #093E78;
+  --color-cosmic-navy: #062950;
+  --color-purple-royal: #093E78;
+  --color-purple-primary: #093E78;
+  --color-purple-vibrant: #0D519B;
+  --color-purple-light: #6BA7E8;
+  --color-purple-glow: rgba(9, 62, 120, 0.36);
+  --color-nebula-blue: rgba(9, 62, 120, 0.38);
+  --color-nebula-purple: rgba(9, 62, 120, 0.26);
+  --color-nebula-gold: rgba(182, 255, 0, 0.08);
+
+  /* High-Contrast Neutral Typography */
+  --text-white: #F5F7FA;
+  --text-warm-white: #FFFFFF;
+  --text-light: #E4E9F0;
+  --text-champagne: #D8E0EA;
+  --text-muted: #9BA7B8;
+  --text-dim: #6E7B8E;
+
+  /* Crisp Borders & Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-gold: rgba(182, 255, 0, 0.24);
+  --border-gold-hover: rgba(182, 255, 0, 0.65);
+  --border-gold-bright: rgba(182, 255, 0, 0.55);
+  --border-purple: rgba(9, 62, 120, 0.65);
+  --border-cyan: rgba(182, 255, 0, 0.32);
+
+  /* Cohesive Black + Deep Blue + Lime Gradients */
+  --grad-space-void: linear-gradient(135deg, #0B0B0C 0%, #091B31 48%, #093E78 100%);
+  --grad-gold-metallic: linear-gradient(90deg, #B6FF00 0%, #D9FF7A 100%);
+  --grad-gold-text: linear-gradient(95deg, #FFFFFF 0%, #C8FF3D 55%, #B6FF00 100%);
+  --grad-gold-btn: linear-gradient(135deg, #B6FF00 0%, #9EE300 100%);
+  --grad-gold-btn-hover: linear-gradient(135deg, #CCFF47 0%, #B6FF00 100%);
+  --grad-hero-name: linear-gradient(100deg, #FFFFFF 20%, #E7F0F9 68%, #B6FF00 100%);
+  --grad-purple-gold: linear-gradient(135deg, #093E78 0%, #B6FF00 100%);
+  --grad-cyan-purple: linear-gradient(135deg, #093E78 0%, #B6FF00 100%);
+  --grad-card-surface: linear-gradient(160deg, rgba(16, 20, 28, 0.88) 0%, rgba(11, 11, 12, 0.94) 100%);
+  --grad-card-royal: linear-gradient(155deg, rgba(9, 62, 120, 0.32) 0%, rgba(11, 11, 12, 0.94) 100%);
+  --grad-pill: linear-gradient(135deg, rgba(9, 62, 120, 0.42) 0%, rgba(11, 11, 12, 0.85) 100%);
+  --grad-gold-divider: linear-gradient(90deg, transparent 0%, rgba(9, 62, 120, 0.65) 28%, rgba(182, 255, 0, 0.6) 50%, rgba(9, 62, 120, 0.65) 72%, transparent 100%);
+  --grad-accent-btn: linear-gradient(135deg, #093E78 0%, #07294F 100%);
 
   /* Typography */
-  --font-royal: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-royal: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'Space Grotesk', monospace;
+  --font-mono: 'Space Grotesk', ui-monospace, SFMono-Regular, monospace;
 
-  /* Elevation Shadows & Cosmic Glows */
-  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.55);
-  --shadow-md: 0 12px 35px rgba(0, 0, 0, 0.70);
-  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.88);
-  --shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.22);
-  --glow-purple: 0 0 35px rgba(139, 92, 246, 0.22);
-  --glow-gold: 0 0 35px rgba(212, 175, 55, 0.26);
-  --glow-gold-subtle: 0 0 20px rgba(212, 175, 55, 0.15);
+  /* Elevation Shadows */
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.50);
+  --shadow-md: 0 14px 38px rgba(0, 0, 0, 0.62);
+  --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.78);
+  --shadow-gold: 0 10px 28px rgba(182, 255, 0, 0.16);
+  --glow-purple: 0 0 42px rgba(9, 62, 120, 0.36);
+  --glow-cyan: 0 0 28px rgba(182, 255, 0, 0.18);
+  --glow-gold: 0 0 28px rgba(182, 255, 0, 0.18);
+  --glow-gold-subtle: 0 0 22px rgba(9, 62, 120, 0.28);
 
-  /* Sizing & Radii */
-  --max-width: 1220px;
-  --nav-height: 78px;
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 22px;
+  /* Sizing & Radii — Sharp Editorial Aesthetic */
+  --max-width: 1240px;
+  --nav-height: 76px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
   --radius-full: 9999px;
 
   /* Transitions */

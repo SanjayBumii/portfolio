@@ -24,7 +24,7 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.35), transparent);
+  background: linear-gradient(90deg, transparent, rgba(182, 255, 0, 0.35), transparent);
   pointer-events: none;
 }
 
@@ -86,7 +86,7 @@
 
 .chip-item:hover {
   border-color: var(--color-gold-metallic);
-  background: rgba(212, 175, 55, 0.1);
+  background: rgba(182, 255, 0, 0.1);
   transform: translateY(-2px);
   color: var(--color-gold-champagne);
 }
@@ -122,14 +122,14 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.35), transparent);
+  background: linear-gradient(90deg, transparent, rgba(182, 255, 0, 0.35), transparent);
   pointer-events: none;
 }
 
 .info-card:hover {
   transform: translateY(-5px);
   border-color: var(--border-gold-hover);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 175, 55, 0.18);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(182, 255, 0, 0.18);
 }
 
 .info-card-header {
@@ -144,7 +144,7 @@
   height: 42px;
   border-radius: 11px;
   border: 1px solid var(--border-gold);
-  background: rgba(212, 175, 55, 0.08);
+  background: rgba(182, 255, 0, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;

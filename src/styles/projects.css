@@ -1,61 +1,10 @@
 /* ==========================================================
-   PREMIUM ROYAL CINEMATIC PROJECTS SHOWCASE
-   Obsidian Glass, Royal Purple Gradient, Champagne Gold Accents
+   PROJECTS SHOWCASE — EDITORIAL ASYMMETRICAL LAYOUT
+   #0B0B0C + #093E78 + #B6FF00 Lime Highlights
    ========================================================== */
-
 .projects-section {
   position: relative;
   z-index: 1;
-  overflow: hidden;
-  padding: 100px 0;
-}
-
-/* ==========================================================
-   11. PROJECT BACKGROUND: Subtle Cosmic Environment
-   Deep-space stars, subtle nebula, faint galaxy glow (BEHIND cards)
-   ========================================================== */
-.projects-cosmic-environment {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-}
-
-.projects-galaxy-glow {
-  position: absolute;
-  top: 40px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 900px;
-  height: 520px;
-  background: radial-gradient(ellipse at 50% 30%, rgba(139, 92, 246, 0.16) 0%, rgba(212, 175, 55, 0.07) 40%, transparent 75%);
-  filter: blur(80px);
-  pointer-events: none;
-}
-
-.projects-nebula-cloud {
-  position: absolute;
-  bottom: 0;
-  right: -80px;
-  width: 600px;
-  height: 600px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(30, 58, 138, 0.12) 0%, rgba(124, 58, 237, 0.08) 50%, transparent 75%);
-  filter: blur(100px);
-  pointer-events: none;
-}
-
-.projects-particle-faint {
-  position: absolute;
-  inset: 0;
-  background-image:
-    radial-gradient(1px 1px at 20% 30%, rgba(255, 255, 255, 0.4), transparent),
-    radial-gradient(1.2px 1.2px at 70% 25%, rgba(243, 229, 171, 0.5), transparent),
-    radial-gradient(1px 1px at 40% 75%, rgba(212, 175, 55, 0.4), transparent),
-    radial-gradient(1.2px 1.2px at 85% 65%, rgba(255, 255, 255, 0.35), transparent);
-  background-size: 100% 100%;
-  opacity: 0.6;
 }
 
 .projects-container {
@@ -63,285 +12,255 @@
   z-index: 1;
 }
 
-/* ==========================================================
-   6. PROJECTS HERO HEADER
-   ========================================================== */
+.projects-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
 .projects-header {
-  text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 0;
 }
 
 .badge-sparkle-icon {
-  color: var(--color-gold-champagne);
+  color: #B6FF00;
 }
 
 .projects-hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.2rem, 5vw, 3.2rem);
-  font-weight: 700;
-  color: var(--text-white);
-  letter-spacing: -0.02em;
-  margin-bottom: 14px;
+  font-size: clamp(2.1rem, 4vw, 3.25rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.03em;
+  margin-bottom: 12px;
 }
 
 .gradient-text-gold {
-  background: var(--grad-gold-metallic);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-  text-shadow: 0 0 30px rgba(212, 175, 55, 0.25);
+  color: #B6FF00;
 }
 
 .projects-hero-subtitle {
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   color: var(--text-muted);
-  max-width: 620px;
-  margin: 0 auto 30px auto;
+  max-width: 580px;
   line-height: 1.65;
 }
 
-/* ==========================================================
-   10. PROJECT CATEGORY FILTER
-   Dark glass, gold border, active subtle gold background
-   ========================================================== */
+/* Filter Bar */
 .projects-filter-bar {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 6px 8px;
-  border-radius: var(--radius-full);
-  background: rgba(10, 14, 28, 0.7);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid var(--border-gold);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-  margin: 0 auto;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 8px;
+  background: rgba(14, 18, 26, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .project-filter-btn {
-  padding: 8px 22px;
-  border-radius: var(--radius-full);
+  padding: 8px 18px;
+  border-radius: 5px;
   background: transparent;
   border: 1px solid transparent;
-  font-family: var(--font-royal);
-  font-size: 0.84rem;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
   color: var(--text-muted);
-  cursor: pointer;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   transition: all var(--transition-fast);
-  letter-spacing: 0.04em;
 }
 
 .project-filter-btn:hover {
-  color: var(--color-gold-champagne);
-  border-color: rgba(212, 175, 55, 0.35);
-  background: rgba(212, 175, 55, 0.08);
+  color: #FFFFFF;
 }
 
 .project-filter-btn.active {
-  background: rgba(212, 175, 55, 0.18);
-  border-color: var(--color-gold-metallic);
-  color: var(--color-gold-champagne);
-  font-weight: 700;
-  box-shadow: 0 0 16px rgba(212, 175, 55, 0.3);
+  background: #B6FF00;
+  color: #0B0B0C;
+  border-color: #B6FF00;
 }
 
-/* ==========================================================
-   9. BALANCED RESPONSIVE GRID
-   2 Columns for optimal luxury case-study presentation
-   ========================================================== */
+/* Asymmetrical Showcase Grid */
 .projects-showcase-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 36px;
-  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
 }
 
-/* ==========================================================
-   7. PROJECT CARD DESIGN & 8. HOVER EFFECT
-   Deep black glass, royal purple gradient, metallic gold border,
-   rounded corners, backdrop blur, diagonal light sweep reflection
-   ========================================================== */
+/* Project Card */
 .royal-project-card {
   display: flex;
   flex-direction: column;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, rgba(14, 17, 34, 0.85) 0%, rgba(7, 9, 20, 0.94) 100%);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid var(--border-gold);
-  padding: 32px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(160deg, rgba(16, 20, 28, 0.9) 0%, rgba(11, 11, 12, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 28px;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.75);
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.4s ease,
-              box-shadow 0.4s ease,
-              background 0.5s ease;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.58);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Subtle Royal Purple Glow on Top Rim */
-.royal-project-card::before {
-  content: '';
+.project-border-runner {
   position: absolute;
   top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent 0%, rgba(243, 229, 171, 0.45) 50%, transparent 100%);
-  pointer-events: none;
-}
-
-/* 8. Diagonal Light Reflection Sweep */
-.project-card-light-sweep {
-  position: absolute;
-  top: -60%;
-  left: -70%;
-  width: 50%;
-  height: 230%;
-  background: linear-gradient(
-    65deg,
-    transparent 0%,
-    rgba(243, 229, 171, 0.03) 25%,
-    rgba(243, 229, 171, 0.16) 50%,
-    rgba(212, 175, 55, 0.08) 58%,
-    transparent 80%
-  );
-  transform: rotate(25deg);
+  left: -100%;
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #B6FF00 50%, transparent 100%);
   pointer-events: none;
   opacity: 0;
-  transition: transform 0.95s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
-  z-index: 3;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
 }
 
-.royal-project-card:hover .project-card-light-sweep {
-  transform: rotate(25deg) translate(340%, 0);
+.royal-project-card:hover .project-border-runner {
   opacity: 1;
+  transform: translateX(280%);
 }
 
-/* Card Hover States: Professional slight lift, illuminated border, deeper shadow */
 .royal-project-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--border-gold-hover);
-  background: linear-gradient(180deg, rgba(20, 24, 46, 0.9) 0%, rgba(9, 11, 24, 0.96) 100%);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9), 0 0 35px rgba(212, 175, 55, 0.22);
+  border-color: rgba(182, 255, 0, 0.56);
+  box-shadow: 0 26px 64px rgba(0, 0, 0, 0.74), 0 0 34px rgba(9, 62, 120, 0.38);
 }
 
-/* Card Header Strip */
+.featured-project-card {
+  background: linear-gradient(155deg, rgba(9, 62, 120, 0.32) 0%, rgba(11, 11, 12, 0.96) 72%);
+  border: 1px solid rgba(182, 255, 0, 0.38);
+}
+
+/* Card Header Bar */
 .project-card-header-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-bottom: 22px;
   padding-bottom: 14px;
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .project-number-badge {
-  font-family: var(--font-royal);
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--color-gold-champagne);
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #B6FF00;
   display: flex;
   align-items: baseline;
   gap: 4px;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
 }
 
-.num-sep, .num-max {
+.num-sep,
+.num-max {
   color: var(--text-dim);
-  font-size: 0.85rem;
+  font-size: 0.82rem;
+}
+
+.project-header-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .project-card-date {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 12px;
-  border-radius: var(--radius-full);
-  background: rgba(212, 175, 55, 0.08);
-  border: 1px solid var(--border-gold);
-  font-family: var(--font-royal);
-  font-size: 0.76rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgba(9, 62, 120, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
   font-weight: 600;
-  color: var(--color-gold-champagne);
+  color: #E4E9F0;
 }
 
 .date-icon {
-  color: var(--color-gold-metallic);
+  color: #B6FF00;
 }
 
-/* ==========================================================
-   PROJECT PREVIEW
-   Large visual, zoom on hover, dark overlay, gold border glow
-   ========================================================== */
+/* Featured Split vs Standard Layout */
+.project-featured-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.project-standard-stack {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 28px;
+  align-items: center;
+}
+
+/* Preview Frame */
 .project-preview-frame {
   position: relative;
   width: 100%;
-  height: 250px;
-  border-radius: var(--radius-md);
+  height: 300px;
+  border-radius: 10px;
   overflow: hidden;
-  background: #060814;
-  border: 1px solid var(--border-gold);
-  margin-bottom: 24px;
-  transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
+  background: #0B0B0C;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: border-color 0.3s ease;
+}
+
+.featured-project-card .project-preview-frame {
+  height: 340px;
+  border-color: rgba(182, 255, 0, 0.28);
 }
 
 .royal-project-card:hover .project-preview-frame {
-  border-color: var(--color-gold-metallic);
-  box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
+  border-color: rgba(182, 255, 0, 0.55);
 }
 
 .project-preview-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .royal-project-card:hover .project-preview-img {
-  transform: scale(1.06);
+  transform: scale(1.07);
 }
 
 .project-preview-overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(3, 4, 10, 0.2) 0%, rgba(3, 4, 10, 0.65) 100%);
-  opacity: 0.35;
-  transition: opacity 0.4s ease;
+  background: linear-gradient(180deg, transparent 55%, rgba(11, 11, 12, 0.55) 100%);
   pointer-events: none;
-}
-
-.royal-project-card:hover .project-preview-overlay {
-  opacity: 0.65;
 }
 
 .project-category-chip {
   position: absolute;
-  top: 14px;
-  left: 14px;
-  padding: 5px 13px;
-  border-radius: var(--radius-full);
-  background: rgba(5, 7, 16, 0.9);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--border-gold);
-  font-family: var(--font-royal);
-  font-size: 0.72rem;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: 4px;
+  background: rgba(11, 11, 12, 0.9);
+  border: 1px solid rgba(182, 255, 0, 0.45);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
   font-weight: 700;
-  color: var(--color-gold-champagne);
-  letter-spacing: 0.05em;
+  color: #B6FF00;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   z-index: 2;
 }
 
-/* ==========================================================
-   PROJECT CONTENT BODY
-   ========================================================== */
+/* Content */
 .project-card-content {
   display: flex;
   flex-direction: column;
-  flex: 1;
 }
 
 .project-title-group {
@@ -350,59 +269,54 @@
 
 .project-royal-title {
   font-family: var(--font-heading);
-  font-size: 1.65rem;
-  font-weight: 700;
-  color: var(--text-white);
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  font-weight: 800;
+  color: #FFFFFF;
   letter-spacing: -0.02em;
   margin-bottom: 8px;
-  transition: color var(--transition-fast);
-}
-
-.royal-project-card:hover .project-royal-title {
-  color: var(--text-warm-white);
 }
 
 .project-gold-accent-line {
-  width: 44px;
-  height: 2px;
-  background: var(--grad-gold-metallic);
-  border-radius: 1px;
-  box-shadow: 0 0 8px rgba(212, 175, 55, 0.45);
+  width: 48px;
+  height: 3px;
+  background: #B6FF00;
   margin-bottom: 10px;
 }
 
 .project-royal-subtitle {
-  font-family: var(--font-royal);
-  font-size: 0.82rem;
-  color: var(--color-gold-champagne);
-  letter-spacing: 0.05em;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #9EC5F2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   display: block;
 }
 
 .project-royal-description {
-  font-size: 0.94rem;
-  line-height: 1.68;
+  font-size: 0.95rem;
+  line-height: 1.66;
   color: var(--text-muted);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
-/* Technical Highlights Box */
 .project-features-box {
-  margin-bottom: 20px;
-  padding: 12px 14px;
-  border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: rgba(11, 11, 12, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 2px solid #093E78;
 }
 
 .features-box-label {
   display: block;
-  font-family: var(--font-royal);
-  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   font-weight: 700;
-  color: var(--color-gold-champagne);
+  color: #B6FF00;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   margin-bottom: 8px;
 }
 
@@ -410,7 +324,7 @@
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
 }
 
 .features-box-item {
@@ -418,64 +332,52 @@
   align-items: flex-start;
   gap: 8px;
   font-size: 0.85rem;
-  color: var(--text-light);
+  color: #E4E9F0;
   line-height: 1.45;
 }
 
 .feature-check-icon {
-  color: var(--color-gold-metallic);
+  color: #B6FF00;
   flex-shrink: 0;
   margin-top: 2px;
 }
 
-/* ==========================================================
-   TECHNOLOGY BADGES (Mini Rounded Pills)
-   ========================================================== */
+/* Technology Pills */
 .project-tech-pills-row {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin-bottom: 26px;
+  margin-bottom: 22px;
 }
 
 .royal-tech-badge {
   display: inline-flex;
   align-items: center;
-  padding: 5px 12px;
-  border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border-gold);
-  font-family: var(--font-heading);
+  padding: 5px 11px;
+  border-radius: 4px;
+  background: rgba(9, 62, 120, 0.36);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
   font-size: 0.76rem;
   font-weight: 600;
-  color: var(--text-light);
+  color: #E4E9F0;
   transition: all var(--transition-fast);
 }
 
-.royal-project-card:hover .royal-tech-badge {
-  border-color: rgba(212, 175, 55, 0.4);
-  background: rgba(212, 175, 55, 0.06);
-}
-
 .royal-tech-badge:hover {
-  border-color: var(--color-gold-metallic) !important;
-  background: rgba(212, 175, 55, 0.15) !important;
-  color: var(--color-gold-champagne) !important;
-  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  border-color: #B6FF00;
+  color: #B6FF00;
 }
 
-/* ==========================================================
-   ACTION BUTTONS: GitHub & Live Demo
-   ========================================================== */
+/* Action Row */
 .project-action-buttons-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding-top: 20px;
-  border-top: 1px solid var(--border-subtle);
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   flex-wrap: wrap;
-  margin-top: auto;
 }
 
 .project-action-primary-group {
@@ -488,108 +390,87 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 9px 16px;
-  border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border-gold);
+  padding: 10px 18px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   font-size: 0.86rem;
   font-weight: 600;
-  color: var(--text-warm-white);
-  transition: all var(--transition-fast);
+  color: #FFFFFF;
 }
 
 .btn-project-github:hover {
-  background: rgba(212, 175, 55, 0.14);
-  border-color: var(--color-gold-metallic);
-  color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.28);
+  border-color: #B6FF00;
+  color: #B6FF00;
 }
 
 .btn-project-demo {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 9px 18px;
-  border-radius: var(--radius-sm);
-  background: var(--grad-gold-btn);
-  color: #040508;
-  font-size: 0.86rem;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background: #B6FF00;
+  color: #0B0B0C;
+  font-size: 0.88rem;
   font-weight: 700;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid #B6FF00;
   transition: all var(--transition-fast);
 }
 
 .btn-project-demo:hover {
-  background: var(--grad-gold-btn-hover);
-  color: #020306;
-  transform: translateY(-2px);
-  box-shadow: 0 0 22px rgba(212, 175, 55, 0.55);
+  background: #C8FF3D;
+  color: #0B0B0C;
+  box-shadow: 0 8px 24px rgba(182, 255, 0, 0.3);
 }
 
 .btn-project-details {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 9px 14px;
-  border-radius: var(--radius-sm);
-  background: transparent;
-  border: 1px solid transparent;
-  font-family: var(--font-royal);
-  font-size: 0.82rem;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: rgba(9, 62, 120, 0.32);
+  border: 1px solid rgba(182, 255, 0, 0.28);
+  font-size: 0.84rem;
   font-weight: 600;
-  color: var(--color-gold-champagne);
-  transition: all var(--transition-fast);
+  color: #B6FF00;
 }
 
 .btn-project-details:hover {
-  border-color: var(--border-gold);
-  background: rgba(212, 175, 55, 0.08);
-  transform: translateY(-2px);
+  background: #093E78;
+  border-color: #B6FF00;
+  color: #FFFFFF;
 }
 
-/* ==========================================================
-   RESPONSIVE DESIGN FOR PROJECTS
-   ========================================================== */
-@media (max-width: 1024px) {
-  .projects-showcase-grid {
+@media screen and (max-width: 960px) {
+  .project-featured-split,
+  .project-standard-stack {
     grid-template-columns: 1fr;
-    max-width: 640px;
-    margin: 0 auto;
+    gap: 22px;
+  }
+
+  .project-preview-frame,
+  .featured-project-card .project-preview-frame {
+    height: 240px;
   }
 }
 
-@media (max-width: 640px) {
+@media screen and (max-width: 640px) {
   .royal-project-card {
-    padding: 22px;
-  }
-
-  .project-preview-frame {
-    height: 200px;
-  }
-
-  .project-royal-title {
-    font-size: 1.4rem;
+    padding: 20px;
   }
 
   .project-action-buttons-row {
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
   }
 
-  .project-action-primary-group {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    width: 100%;
-  }
-
-  .btn-project-github, .btn-project-demo {
-    justify-content: center;
-  }
-
+  .project-action-primary-group,
+  .btn-project-demo,
+  .btn-project-github,
   .btn-project-details {
+    width: 100%;
     justify-content: center;
-    border: 1px solid var(--border-gold);
   }
 }

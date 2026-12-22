@@ -34,7 +34,7 @@ const Languages = () => {
               <p className="language-type">{item.type}</p>
 
               <div className="language-footer">
-                <CheckCircle2 size={15} color="#10b981" />
+                <CheckCircle2 size={15} color="#B6FF00" />
                 <span>Verified Fluency</span>
               </div>
             </div>

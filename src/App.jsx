@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
+import { MotionConfig } from 'framer-motion';
 import ScrollProgress from './components/ScrollProgress';
-import CustomCursor from './components/CustomCursor';
 import BackgroundBlobs from './components/BackgroundBlobs';
 import SectionDivider from './components/SectionDivider';
+import Reveal from './components/Reveal';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -15,6 +16,7 @@ import Experience from './components/Experience';
 import Education from './components/Education';
 import Certifications from './components/Certifications';
 import Languages from './components/Languages';
+import ResumeSection from './components/ResumeSection';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ResumeModal from './components/ResumeModal';
@@ -23,66 +25,86 @@ function App() {
   const [isResumeModalOpen, setIsResumeModalOpen] = useState(false);
 
   return (
-    <div className="app-wrapper">
-      {/* Scroll Progress Bar at the top */}
-      <ScrollProgress />
+    <MotionConfig reducedMotion="user">
+      <div className="app-wrapper">
+        {/* Scroll Progress Bar */}
+        <ScrollProgress />
 
-      {/* Interactive Custom Cursor (auto-disabled on touch/mobile) */}
-      <CustomCursor />
+        {/* Editorial #0B0B0C + #093E78 + Lime Green Ambient Background */}
+        <BackgroundBlobs />
 
-      {/* Ambient animated luxury background & spotlight */}
-      <BackgroundBlobs />
+        {/* Sticky Glass Navbar */}
+        <Navbar onOpenResume={() => setIsResumeModalOpen(true)} />
 
-      {/* Sticky Glass Navbar */}
-      <Navbar onOpenResume={() => setIsResumeModalOpen(true)} />
+        {/* Main Content Sections */}
+        <main id="main-content">
+          <Hero onOpenResume={() => setIsResumeModalOpen(true)} />
+          <SectionDivider label="01 / ABOUT" />
 
-      {/* Main Content Sections */}
-      <main id="main-content">
-        <Hero onOpenResume={() => setIsResumeModalOpen(true)} />
-        <SectionDivider />
+          <Reveal>
+            <About />
+          </Reveal>
+          <SectionDivider label="02 / STACK" />
 
-        <About />
-        <SectionDivider />
+          <Reveal>
+            <TechStack />
+          </Reveal>
+          <SectionDivider label="03 / SKILLS" />
 
-        <TechStack />
-        <SectionDivider />
+          <Skills />
+          <SectionDivider label="04 / WORK" />
 
-        <Skills />
-        <SectionDivider />
+          <Projects />
+          <SectionDivider label="05 / SERVICES" />
 
-        <Projects />
-        <SectionDivider />
+          <Reveal>
+            <Services />
+          </Reveal>
+          <SectionDivider label="06 / FOCUS" />
 
-        <Services />
-        <SectionDivider />
+          <Reveal>
+            <WhyMe />
+          </Reveal>
+          <SectionDivider label="07 / PATH" />
 
-        <WhyMe />
-        <SectionDivider />
+          <Reveal>
+            <Experience />
+          </Reveal>
+          <SectionDivider label="08 / EDU" />
 
-        <Experience />
-        <SectionDivider />
+          <Reveal>
+            <Education />
+          </Reveal>
+          <SectionDivider label="09 / CERT" />
 
-        <Education />
-        <SectionDivider />
+          <Reveal>
+            <Certifications />
+          </Reveal>
+          <SectionDivider label="10 / LANG" />
 
-        <Certifications />
-        <SectionDivider />
+          <Reveal>
+            <Languages />
+          </Reveal>
+          <SectionDivider label="11 / CV" />
 
-        <Languages />
-        <SectionDivider />
+          <ResumeSection onOpenResume={() => setIsResumeModalOpen(true)} />
+          <SectionDivider label="12 / CONTACT" />
 
-        <Contact />
-      </main>
+          <Reveal>
+            <Contact />
+          </Reveal>
+        </main>
 
-      {/* Footer */}
-      <Footer />
+        {/* Footer */}
+        <Footer />
 
-      {/* Resume Viewer & Download Modal */}
-      <ResumeModal
-        isOpen={isResumeModalOpen}
-        onClose={() => setIsResumeModalOpen(false)}
-      />
-    </div>
+        {/* Resume Viewer & Download Modal */}
+        <ResumeModal
+          isOpen={isResumeModalOpen}
+          onClose={() => setIsResumeModalOpen(false)}
+        />
+      </div>
+    </MotionConfig>
   );
 }
 

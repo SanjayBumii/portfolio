@@ -1,107 +1,123 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import { skillCategories } from '../data/skills';
 import {
   Cpu,
   Atom,
   Code2,
+  Coffee,
   FileCode,
   Palette,
+  LayoutTemplate,
   Terminal,
   Server,
   Database,
   Network,
+  KeyRound,
+  ShieldCheck,
   GitBranch,
   Laptop,
+  Send,
 } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
+import Reveal from './Reveal';
 
-const skillIconConfig = {
-  'React.js': { icon: Atom, color: '#38bdf8' },
-  'JavaScript': { icon: Code2, color: '#f0c342' },
-  'HTML': { icon: FileCode, color: '#f97316' },
-  'CSS': { icon: Palette, color: '#38bdf8' },
-  'Node.js': { icon: Terminal, color: '#22c55e' },
-  'Express.js': { icon: Server, color: '#c084fc' },
-  'MongoDB': { icon: Database, color: '#10b981' },
-  'REST API': { icon: Network, color: '#06b6d4' },
-  'Git': { icon: GitBranch, color: '#f43f5e' },
-  'GitHub': { icon: GithubIcon, color: '#ffffff' },
-  'VS Code': { icon: Laptop, color: '#0ea5e9' },
+const skillIconMap = {
+  HTML: FileCode,
+  CSS: Palette,
+  JavaScript: Code2,
+  'React.js': Atom,
+  Bootstrap: LayoutTemplate,
+  'Node.js': Terminal,
+  'Express.js': Server,
+  'REST API': Network,
+  JWT: KeyRound,
+  bcrypt: ShieldCheck,
+  MongoDB: Database,
+  Java: Coffee,
+  'VS Code': Laptop,
+  Postman: Send,
+  Git: GitBranch,
+  GitHub: GithubIcon,
 };
 
 const Skills = () => {
-  let globalCardIndex = 0;
-
   return (
     <section id="skills" className="section skills-section-root">
-      {/* Subtle Cosmic Depth Elements Behind Skills */}
-      <div className="skills-cosmic-backdrop" aria-hidden="true">
-        <div className="skills-nebula-glow" />
-        <div className="skills-orbital-curve" />
-      </div>
-
       <div className="container relative-z">
-        {/* Skills Section Header */}
-        <div className="section-header">
+        <Reveal className="section-header">
           <div className="section-badge">
             <Cpu size={14} />
-            <span>SKILLS</span>
+            <span>Technical Skills</span>
           </div>
           <h2 className="section-title">
-            Technologies I <span className="gradient-text">Build With</span>
+            Tools &amp; <span className="gradient-text">Technologies</span>
           </h2>
           <p className="section-subtitle">
-            Core technologies and developer tools from my verified resume used to engineer clean, responsive, and production-grade web applications.
+            Frontend, backend, database, programming, and developer tools I use to engineer responsive MERN stack applications.
           </p>
-        </div>
+        </Reveal>
 
-        {/* Skill Category Groups with Royal Headings & Collectible Cards */}
         <div className="skills-categories-container">
-          {skillCategories.map((category) => (
-            <div key={category.id} className="skill-category-group">
-              {/* Category Header with Gold Accent Line */}
-              <div className="skill-category-header">
-                <div className="skill-category-title-row">
-                  <span className="skill-category-label">{category.title}</span>
-                  <span className="skill-category-count">{category.skills.length} TECHNOLOGIES</span>
-                </div>
-                <div className="category-gold-line" />
+          {skillCategories.map((category, catIdx) => (
+            <Reveal
+              key={category.id}
+              className="skill-category-group"
+              delay={catIdx * 0.06}
+            >
+              <div className="skill-category-sidebar">
+                <span className="skill-category-index">{category.categoryNumber}</span>
+                <h3 className="skill-category-label">{category.title}</h3>
+                <p className="skill-category-desc">{category.description}</p>
               </div>
 
-              {/* Grid of Individual Royal Collectible Skill Cards */}
               <div className="skills-collectible-grid">
-                {category.skills.map((skill) => {
-                  const currentIdx = globalCardIndex++;
-                  const config = skillIconConfig[skill.name] || { icon: Cpu, color: '#d4af37' };
-                  const IconComponent = config.icon;
+                {category.skills.map((skill, idx) => {
+                  const IconComponent = skillIconMap[skill.name] || Cpu;
 
                   return (
-                    <div
+                    <motion.div
                       key={skill.name}
-                      className="luxury-skill-card interactive-target animate-slide-up"
-                      style={{ animationDelay: `${currentIdx * 0.05}s` }}
+                      className="luxury-skill-card"
+                      initial={{ opacity: 0, y: 20, scale: 0.94 }}
+                      whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                      viewport={{ once: true, amount: 0.12 }}
+                      transition={{
+                        duration: 0.45,
+                        delay: idx * 0.055,
+                        ease: [0.16, 1, 0.3, 1],
+                      }}
+                      whileHover={{
+                        y: -6,
+                        scale: 1.035,
+                        rotateX: 6,
+                        rotateY: -6,
+                        transition: { type: 'spring', stiffness: 320, damping: 20 },
+                      }}
+                      style={{ transformStyle: 'preserve-3d' }}
                     >
-                      {/* Premium Light Sweep Reflection */}
-                      <div className="skill-card-light-sweep" aria-hidden="true" />
+                      <span className="skill-border-sweep" aria-hidden="true" />
 
-                      {/* Card Top: Luxury Icon Container & Gold Dot */}
                       <div className="skill-card-top">
-                        <div className="skill-icon-luxury-box">
-                          <IconComponent size={22} color={config.color} />
-                        </div>
-                        <span className="skill-card-sparkle" />
+                        <motion.div
+                          className="skill-icon-luxury-box"
+                          whileHover={{ rotate: 8, scale: 1.12 }}
+                          transition={{ type: 'spring', stiffness: 360, damping: 18 }}
+                        >
+                          <IconComponent size={20} />
+                        </motion.div>
+                        <span className="skill-card-marker" aria-hidden="true" />
                       </div>
 
-                      {/* Card Content */}
                       <div className="skill-card-content">
                         <h4 className="skill-tech-name">{skill.name}</h4>
                         <span className="skill-tech-tag">{skill.tag}</span>
                       </div>
-                    </div>
+                    </motion.div>
                   );
                 })}
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>

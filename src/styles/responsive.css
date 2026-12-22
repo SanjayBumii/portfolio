@@ -24,7 +24,7 @@
     top: 0;
     left: 50%;
     transform: translateX(-50%);
-    background: linear-gradient(180deg, rgba(139, 92, 246, 0.4), rgba(245, 158, 11, 0.4));
+    background: linear-gradient(180deg, rgba(9, 62, 120, 0.4), rgba(182, 255, 0, 0.4));
   }
 
   .arrow-horizontal {
@@ -66,11 +66,6 @@
   .section {
     padding-top: 75px;
     padding-bottom: 75px;
-  }
-
-  /* Disable Custom Cursor on Touch/Tablet */
-  .custom-cursor-dot, .custom-cursor-ring {
-    display: none !important;
   }
 
   /* Navbar Mobile Hamburger */

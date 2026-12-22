@@ -1,6 +1,9 @@
 import React, { useEffect } from 'react';
-import { X, Calendar, CheckCircle2, Layers, Cpu, Code2 } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { X, CheckCircle2, Cpu, ExternalLink } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
+
+const hasRealUrl = (url) => Boolean(url && url !== '#' && /^https?:\/\//i.test(url));
 
 const ProjectModal = ({ project, onClose }) => {
   useEffect(() => {
@@ -19,27 +22,44 @@ const ProjectModal = ({ project, onClose }) => {
 
   if (!project) return null;
 
+  const showGithub = hasRealUrl(project.github);
+  const showLiveDemo = hasRealUrl(project.liveDemo);
+
   return (
-    <div
+    <motion.div
       className="modal-overlay"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-project-title"
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0.22 }}
     >
-      <div className="modal-container" onClick={(e) => e.stopPropagation()}>
-        {/* Header */}
+      <motion.div
+        className="modal-container"
+        onClick={(e) => e.stopPropagation()}
+        initial={{ opacity: 0, scale: 0.95, y: 16 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        exit={{ opacity: 0, scale: 0.95, y: 12 }}
+        transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
+      >
         <div className="modal-header">
           <div className="modal-header-left">
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span className="badge badge-purple">{project.number}</span>
+              <span className="badge badge-gold">{project.number}</span>
               <span className="modal-category-tag">{project.category}</span>
             </div>
-            <h3 id="modal-project-title" className="modal-title" style={{ marginTop: '4px' }}>
+            <h3
+              id="modal-project-title"
+              className="modal-title"
+              style={{ marginTop: '4px' }}
+            >
               {project.title}
             </h3>
-            <span style={{ fontSize: '0.82rem', color: 'var(--color-gold-light)' }}>
-              {project.date}
+            <span style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>
+              {project.subtitle} &bull; {project.date}
             </span>
           </div>
 
@@ -53,7 +73,6 @@ const ProjectModal = ({ project, onClose }) => {
           </button>
         </div>
 
-        {/* Scrollable Body */}
         <div className="modal-body">
           <div className="modal-image-preview">
             <img src={project.image} alt={project.title} />
@@ -67,8 +86,8 @@ const ProjectModal = ({ project, onClose }) => {
           {project.features && (
             <div>
               <h4 className="modal-section-title">
-                <CheckCircle2 size={18} color="#8b5cf6" />
-                <span>All Implemented Features</span>
+                <CheckCircle2 size={18} color="#B6FF00" />
+                <span>Key Features</span>
               </h4>
               <ul className="modal-feature-list">
                 {project.features.map((feat, idx) => (
@@ -83,12 +102,12 @@ const ProjectModal = ({ project, onClose }) => {
 
           <div>
             <h4 className="modal-section-title">
-              <Cpu size={18} color="#f59e0b" />
-              <span>Technology Stack</span>
+              <Cpu size={18} color="#B6FF00" />
+              <span>Technologies Used</span>
             </h4>
             <div className="modal-tech-pills">
               {project.technologies.map((tech) => (
-                <span key={tech} className="tech-tag-premium">
+                <span key={tech} className="royal-tech-badge">
                   {tech}
                 </span>
               ))}
@@ -96,35 +115,37 @@ const ProjectModal = ({ project, onClose }) => {
           </div>
         </div>
 
-        {/* Footer */}
         <div className="modal-footer">
-          <button
-            type="button"
-            className="btn btn-secondary"
-            onClick={() =>
-              alert(`GitHub placeholder: Source code for ${project.title} can be connected to your repository.`)
-            }
-          >
-            <GithubIcon size={16} />
-            <span>GitHub Repository</span>
-          </button>
+          {showGithub && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-secondary"
+            >
+              <GithubIcon size={16} />
+              <span>GitHub</span>
+            </a>
+          )}
 
-          <button
-            type="button"
-            className="btn btn-primary"
-            onClick={() =>
-              alert(`Live demo placeholder: Deployment link for ${project.title} can be connected here.`)
-            }
-          >
-            <span>Live Demonstration</span>
-          </button>
+          {showLiveDemo && (
+            <a
+              href={project.liveDemo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-gold"
+            >
+              <ExternalLink size={16} />
+              <span>Live Demo</span>
+            </a>
+          )}
 
           <button type="button" className="btn btn-outline" onClick={onClose}>
             Close
           </button>
         </div>
-      </div>
-    </div>
+      </motion.div>
+    </motion.div>
   );
 };
 
